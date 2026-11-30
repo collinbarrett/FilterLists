@@ -287,5 +287,13 @@
     "id": 47,
     "name": "Polish Cookie Consent",
     "supportsAbpUrlScheme": false
+  },
+  {
+    "description": "Native macOS network stealth and telemetry shield with encrypted DNS-over-TLS and a live multi-feed threat sinkhole.",
+    "downloadUrl": "https://gitlab.com/YKupriyanov/Kage/-/releases/permalink/latest/downloads/Kage-macOS.zip",
+    "homeUrl": "https://gitlab.com/YKupriyanov/Kage",
+    "id": 48,
+    "name": "Kage",
+    "supportsAbpUrlScheme": false
   }
 ]

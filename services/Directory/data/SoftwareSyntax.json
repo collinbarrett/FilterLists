@@ -842,5 +842,21 @@
   {
     "softwareId": 47,
     "syntaxId": 56
+  },
+  {
+    "softwareId": 48,
+    "syntaxId": 1
+  },
+  {
+    "softwareId": 48,
+    "syntaxId": 2
+  },
+  {
+    "softwareId": 48,
+    "syntaxId": 9
+  },
+  {
+    "softwareId": 48,
+    "syntaxId": 54
   }
 ]
