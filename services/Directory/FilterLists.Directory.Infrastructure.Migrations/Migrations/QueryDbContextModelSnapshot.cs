@@ -15,7 +15,7 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
     // If you encounter a merge conflict in the line below, it means you need to
     // discard one of the migration branches and recreate its migrations on top of
     // the other branch. See https://aka.ms/efcore-docs-migrations-conflicts for more info.
-    public override string LastMigrationId => "20261123191239_AddMindvetoAiBlocklist";
+    public override string LastMigrationId => "20261130022144_AddKageSoftware";
 
     protected override void BuildModel(ModelBuilder modelBuilder)
     {
@@ -67642,6 +67642,15 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                         HomeUrl = "https://github.com/FiltersHeroes/PolishCookieConsent",
                         Name = "Polish Cookie Consent",
                         SupportsAbpUrlScheme = false
+                    },
+                    new
+                    {
+                        Id = (short)48,
+                        Description = "Native macOS network stealth and telemetry shield with encrypted DNS-over-TLS and a live multi-feed threat sinkhole.",
+                        DownloadUrl = "https://gitlab.com/YKupriyanov/Kage/-/releases/permalink/latest/downloads/Kage-macOS.zip",
+                        HomeUrl = "https://gitlab.com/YKupriyanov/Kage",
+                        Name = "Kage",
+                        SupportsAbpUrlScheme = false
                     });
             });
 
@@ -68714,6 +68723,26 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                     {
                         SoftwareId = (short)47,
                         SyntaxId = (short)56
+                    },
+                    new
+                    {
+                        SoftwareId = (short)48,
+                        SyntaxId = (short)1
+                    },
+                    new
+                    {
+                        SoftwareId = (short)48,
+                        SyntaxId = (short)2
+                    },
+                    new
+                    {
+                        SoftwareId = (short)48,
+                        SyntaxId = (short)9
+                    },
+                    new
+                    {
+                        SoftwareId = (short)48,
+                        SyntaxId = (short)54
                     });
             });
 
