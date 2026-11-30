@@ -45,6 +45,7 @@ import {
   img45,
   img46,
   img47,
+  img48,
 } from "./imgs";
 
 interface Props {
@@ -113,4 +114,5 @@ const icons: { [id: number]: Icon } = {
   45: { image: img45, imageTitle: "AdGuard for Android" },
   46: { image: img46, imageTitle: "Vivaldi's Privacy settings" },
   47: { image: img47, imageTitle: "Polish Cookie Consent" },
+  48: { image: img48, imageTitle: "Kage" },
 };
