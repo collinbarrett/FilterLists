@@ -17933,5 +17933,89 @@
     "primariness": 1,
     "segmentNumber": 1,
     "url": "https://mindveto.app/downloads/domains.txt"
+  },
+  {
+    "filterListId": 2902,
+    "id": 3311,
+    "primariness": 1,
+    "segmentNumber": 1,
+    "url": "https://api.cat-egory.org/api/v1/feeds/profile-security.adblock"
+  },
+  {
+    "filterListId": 2903,
+    "id": 3312,
+    "primariness": 1,
+    "segmentNumber": 1,
+    "url": "https://api.cat-egory.org/api/v1/feeds/profile-security.hosts"
+  },
+  {
+    "filterListId": 2904,
+    "id": 3313,
+    "primariness": 1,
+    "segmentNumber": 1,
+    "url": "https://api.cat-egory.org/api/v1/feeds/profile-security.txt"
+  },
+  {
+    "filterListId": 2905,
+    "id": 3314,
+    "primariness": 1,
+    "segmentNumber": 1,
+    "url": "https://api.cat-egory.org/api/v1/feeds/profile-security.rpz"
+  },
+  {
+    "filterListId": 2906,
+    "id": 3315,
+    "primariness": 1,
+    "segmentNumber": 1,
+    "url": "https://api.cat-egory.org/api/v1/feeds/profile-family.adblock"
+  },
+  {
+    "filterListId": 2907,
+    "id": 3316,
+    "primariness": 1,
+    "segmentNumber": 1,
+    "url": "https://api.cat-egory.org/api/v1/feeds/profile-family.hosts"
+  },
+  {
+    "filterListId": 2908,
+    "id": 3317,
+    "primariness": 1,
+    "segmentNumber": 1,
+    "url": "https://api.cat-egory.org/api/v1/feeds/profile-family.txt"
+  },
+  {
+    "filterListId": 2909,
+    "id": 3318,
+    "primariness": 1,
+    "segmentNumber": 1,
+    "url": "https://api.cat-egory.org/api/v1/feeds/profile-family.rpz"
+  },
+  {
+    "filterListId": 2910,
+    "id": 3319,
+    "primariness": 1,
+    "segmentNumber": 1,
+    "url": "https://api.cat-egory.org/api/v1/feeds/profile-business.adblock"
+  },
+  {
+    "filterListId": 2911,
+    "id": 3320,
+    "primariness": 1,
+    "segmentNumber": 1,
+    "url": "https://api.cat-egory.org/api/v1/feeds/profile-business.hosts"
+  },
+  {
+    "filterListId": 2912,
+    "id": 3321,
+    "primariness": 1,
+    "segmentNumber": 1,
+    "url": "https://api.cat-egory.org/api/v1/feeds/profile-business.txt"
+  },
+  {
+    "filterListId": 2913,
+    "id": 3322,
+    "primariness": 1,
+    "segmentNumber": 1,
+    "url": "https://api.cat-egory.org/api/v1/feeds/profile-business.rpz"
   }
 ]

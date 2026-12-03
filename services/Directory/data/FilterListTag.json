@@ -13742,5 +13742,293 @@
   {
     "filterListId": 2901,
     "tagId": 49
+  },
+  {
+    "filterListId": 2902,
+    "tagId": 6
+  },
+  {
+    "filterListId": 2902,
+    "tagId": 7
+  },
+  {
+    "filterListId": 2902,
+    "tagId": 47
+  },
+  {
+    "filterListId": 2903,
+    "tagId": 6
+  },
+  {
+    "filterListId": 2903,
+    "tagId": 7
+  },
+  {
+    "filterListId": 2903,
+    "tagId": 47
+  },
+  {
+    "filterListId": 2904,
+    "tagId": 6
+  },
+  {
+    "filterListId": 2904,
+    "tagId": 7
+  },
+  {
+    "filterListId": 2904,
+    "tagId": 47
+  },
+  {
+    "filterListId": 2905,
+    "tagId": 6
+  },
+  {
+    "filterListId": 2905,
+    "tagId": 7
+  },
+  {
+    "filterListId": 2905,
+    "tagId": 47
+  },
+  {
+    "filterListId": 2906,
+    "tagId": 6
+  },
+  {
+    "filterListId": 2906,
+    "tagId": 7
+  },
+  {
+    "filterListId": 2906,
+    "tagId": 11
+  },
+  {
+    "filterListId": 2906,
+    "tagId": 12
+  },
+  {
+    "filterListId": 2906,
+    "tagId": 17
+  },
+  {
+    "filterListId": 2906,
+    "tagId": 47
+  },
+  {
+    "filterListId": 2906,
+    "tagId": 49
+  },
+  {
+    "filterListId": 2907,
+    "tagId": 6
+  },
+  {
+    "filterListId": 2907,
+    "tagId": 7
+  },
+  {
+    "filterListId": 2907,
+    "tagId": 11
+  },
+  {
+    "filterListId": 2907,
+    "tagId": 12
+  },
+  {
+    "filterListId": 2907,
+    "tagId": 17
+  },
+  {
+    "filterListId": 2907,
+    "tagId": 47
+  },
+  {
+    "filterListId": 2907,
+    "tagId": 49
+  },
+  {
+    "filterListId": 2908,
+    "tagId": 6
+  },
+  {
+    "filterListId": 2908,
+    "tagId": 7
+  },
+  {
+    "filterListId": 2908,
+    "tagId": 11
+  },
+  {
+    "filterListId": 2908,
+    "tagId": 12
+  },
+  {
+    "filterListId": 2908,
+    "tagId": 17
+  },
+  {
+    "filterListId": 2908,
+    "tagId": 47
+  },
+  {
+    "filterListId": 2908,
+    "tagId": 49
+  },
+  {
+    "filterListId": 2909,
+    "tagId": 6
+  },
+  {
+    "filterListId": 2909,
+    "tagId": 7
+  },
+  {
+    "filterListId": 2909,
+    "tagId": 11
+  },
+  {
+    "filterListId": 2909,
+    "tagId": 12
+  },
+  {
+    "filterListId": 2909,
+    "tagId": 17
+  },
+  {
+    "filterListId": 2909,
+    "tagId": 47
+  },
+  {
+    "filterListId": 2909,
+    "tagId": 49
+  },
+  {
+    "filterListId": 2910,
+    "tagId": 6
+  },
+  {
+    "filterListId": 2910,
+    "tagId": 7
+  },
+  {
+    "filterListId": 2910,
+    "tagId": 11
+  },
+  {
+    "filterListId": 2910,
+    "tagId": 12
+  },
+  {
+    "filterListId": 2910,
+    "tagId": 17
+  },
+  {
+    "filterListId": 2910,
+    "tagId": 24
+  },
+  {
+    "filterListId": 2910,
+    "tagId": 47
+  },
+  {
+    "filterListId": 2910,
+    "tagId": 49
+  },
+  {
+    "filterListId": 2911,
+    "tagId": 6
+  },
+  {
+    "filterListId": 2911,
+    "tagId": 7
+  },
+  {
+    "filterListId": 2911,
+    "tagId": 11
+  },
+  {
+    "filterListId": 2911,
+    "tagId": 12
+  },
+  {
+    "filterListId": 2911,
+    "tagId": 17
+  },
+  {
+    "filterListId": 2911,
+    "tagId": 24
+  },
+  {
+    "filterListId": 2911,
+    "tagId": 47
+  },
+  {
+    "filterListId": 2911,
+    "tagId": 49
+  },
+  {
+    "filterListId": 2912,
+    "tagId": 6
+  },
+  {
+    "filterListId": 2912,
+    "tagId": 7
+  },
+  {
+    "filterListId": 2912,
+    "tagId": 11
+  },
+  {
+    "filterListId": 2912,
+    "tagId": 12
+  },
+  {
+    "filterListId": 2912,
+    "tagId": 17
+  },
+  {
+    "filterListId": 2912,
+    "tagId": 24
+  },
+  {
+    "filterListId": 2912,
+    "tagId": 47
+  },
+  {
+    "filterListId": 2912,
+    "tagId": 49
+  },
+  {
+    "filterListId": 2913,
+    "tagId": 6
+  },
+  {
+    "filterListId": 2913,
+    "tagId": 7
+  },
+  {
+    "filterListId": 2913,
+    "tagId": 11
+  },
+  {
+    "filterListId": 2913,
+    "tagId": 12
+  },
+  {
+    "filterListId": 2913,
+    "tagId": 17
+  },
+  {
+    "filterListId": 2913,
+    "tagId": 24
+  },
+  {
+    "filterListId": 2913,
+    "tagId": 47
+  },
+  {
+    "filterListId": 2913,
+    "tagId": 49
   }
 ]

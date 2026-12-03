@@ -15,7 +15,7 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
     // If you encounter a merge conflict in the line below, it means you need to
     // discard one of the migration branches and recreate its migrations on top of
     // the other branch. See https://aka.ms/efcore-docs-migrations-conflicts for more info.
-    public override string LastMigrationId => "20261130022144_AddKageSoftware";
+    public override string LastMigrationId => "20261203151418_AddCatEgoryProfiles";
 
     protected override void BuildModel(ModelBuilder modelBuilder)
     {
@@ -21503,6 +21503,138 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                         HomeUrl = "https://mindveto.app/network/",
                         LicenseId = 45,
                         Name = "Mindveto AI Blocklist (Domains)"
+                    },
+                    new
+                    {
+                        Id = 2902,
+                        Description = "Blocks confirmed phishing, malware, scams, malicious downloads, command-and-control and look-alike domains. Global coverage with a focus on Turkish sites and Turkish-brand phishing. Rebuilt several times daily from Cat-Egory's open web-categorisation and threat database.",
+                        HomeUrl = "https://cat-egory.org/feeds",
+                        IssuesUrl = "https://github.com/L4zyK0ala/Cat-Egory/issues",
+                        LicenseId = 28,
+                        Name = "Cat-Egory Security Threats (Adblock)",
+                        PolicyUrl = "https://cat-egory.org/accuracy",
+                        SubmissionUrl = "https://cat-egory.org/submit"
+                    },
+                    new
+                    {
+                        Id = 2903,
+                        Description = "Blocks confirmed phishing, malware, scams, malicious downloads, command-and-control and look-alike domains. Global coverage with a focus on Turkish sites and Turkish-brand phishing. Rebuilt several times daily from Cat-Egory's open web-categorisation and threat database.",
+                        HomeUrl = "https://cat-egory.org/feeds",
+                        IssuesUrl = "https://github.com/L4zyK0ala/Cat-Egory/issues",
+                        LicenseId = 28,
+                        Name = "Cat-Egory Security Threats (Hosts)",
+                        PolicyUrl = "https://cat-egory.org/accuracy",
+                        SubmissionUrl = "https://cat-egory.org/submit"
+                    },
+                    new
+                    {
+                        Id = 2904,
+                        Description = "Blocks confirmed phishing, malware, scams, malicious downloads, command-and-control and look-alike domains. Global coverage with a focus on Turkish sites and Turkish-brand phishing. Rebuilt several times daily from Cat-Egory's open web-categorisation and threat database.",
+                        HomeUrl = "https://cat-egory.org/feeds",
+                        IssuesUrl = "https://github.com/L4zyK0ala/Cat-Egory/issues",
+                        LicenseId = 28,
+                        Name = "Cat-Egory Security Threats (Domains)",
+                        PolicyUrl = "https://cat-egory.org/accuracy",
+                        SubmissionUrl = "https://cat-egory.org/submit"
+                    },
+                    new
+                    {
+                        Id = 2905,
+                        Description = "Blocks confirmed phishing, malware, scams, malicious downloads, command-and-control and look-alike domains. Global coverage with a focus on Turkish sites and Turkish-brand phishing. Rebuilt several times daily from Cat-Egory's open web-categorisation and threat database.",
+                        HomeUrl = "https://cat-egory.org/feeds",
+                        IssuesUrl = "https://github.com/L4zyK0ala/Cat-Egory/issues",
+                        LicenseId = 28,
+                        Name = "Cat-Egory Security Threats (RPZ)",
+                        PolicyUrl = "https://cat-egory.org/accuracy",
+                        SubmissionUrl = "https://cat-egory.org/submit"
+                    },
+                    new
+                    {
+                        Id = 2906,
+                        Description = "Includes Cat-Egory Security Threats and blocks adult content, licensed and illegal gambling, illegal drugs, violence, weapons, hate and discrimination, and proxy/unblocker services. Global coverage with a focus on Turkish sites. Rebuilt several times daily. Attribution: Cat-Egory contributors.",
+                        HomeUrl = "https://cat-egory.org/feeds",
+                        IssuesUrl = "https://github.com/L4zyK0ala/Cat-Egory/issues",
+                        LicenseId = 24,
+                        Name = "Cat-Egory Family Filter (Adblock)",
+                        PolicyUrl = "https://cat-egory.org/accuracy",
+                        SubmissionUrl = "https://cat-egory.org/submit"
+                    },
+                    new
+                    {
+                        Id = 2907,
+                        Description = "Includes Cat-Egory Security Threats and blocks adult content, licensed and illegal gambling, illegal drugs, violence, weapons, hate and discrimination, and proxy/unblocker services. Global coverage with a focus on Turkish sites. Rebuilt several times daily. Attribution: Cat-Egory contributors.",
+                        HomeUrl = "https://cat-egory.org/feeds",
+                        IssuesUrl = "https://github.com/L4zyK0ala/Cat-Egory/issues",
+                        LicenseId = 24,
+                        Name = "Cat-Egory Family Filter (Hosts)",
+                        PolicyUrl = "https://cat-egory.org/accuracy",
+                        SubmissionUrl = "https://cat-egory.org/submit"
+                    },
+                    new
+                    {
+                        Id = 2908,
+                        Description = "Includes Cat-Egory Security Threats and blocks adult content, licensed and illegal gambling, illegal drugs, violence, weapons, hate and discrimination, and proxy/unblocker services. Global coverage with a focus on Turkish sites. Rebuilt several times daily. Attribution: Cat-Egory contributors.",
+                        HomeUrl = "https://cat-egory.org/feeds",
+                        IssuesUrl = "https://github.com/L4zyK0ala/Cat-Egory/issues",
+                        LicenseId = 24,
+                        Name = "Cat-Egory Family Filter (Domains)",
+                        PolicyUrl = "https://cat-egory.org/accuracy",
+                        SubmissionUrl = "https://cat-egory.org/submit"
+                    },
+                    new
+                    {
+                        Id = 2909,
+                        Description = "Includes Cat-Egory Security Threats and blocks adult content, licensed and illegal gambling, illegal drugs, violence, weapons, hate and discrimination, and proxy/unblocker services. Global coverage with a focus on Turkish sites. Rebuilt several times daily. Attribution: Cat-Egory contributors.",
+                        HomeUrl = "https://cat-egory.org/feeds",
+                        IssuesUrl = "https://github.com/L4zyK0ala/Cat-Egory/issues",
+                        LicenseId = 24,
+                        Name = "Cat-Egory Family Filter (RPZ)",
+                        PolicyUrl = "https://cat-egory.org/accuracy",
+                        SubmissionUrl = "https://cat-egory.org/submit"
+                    },
+                    new
+                    {
+                        Id = 2910,
+                        Description = "Includes Cat-Egory Family Filter (confirmed security threats, adult content, gambling, illegal drugs, violence, weapons, hate and discrimination, and proxy/unblocker services) and adds piracy sites. Global coverage with a focus on Turkish sites. Rebuilt several times daily. Attribution: Cat-Egory contributors.",
+                        HomeUrl = "https://cat-egory.org/feeds",
+                        IssuesUrl = "https://github.com/L4zyK0ala/Cat-Egory/issues",
+                        LicenseId = 24,
+                        Name = "Cat-Egory Business Filter (Adblock)",
+                        PolicyUrl = "https://cat-egory.org/accuracy",
+                        SubmissionUrl = "https://cat-egory.org/submit"
+                    },
+                    new
+                    {
+                        Id = 2911,
+                        Description = "Includes Cat-Egory Family Filter (confirmed security threats, adult content, gambling, illegal drugs, violence, weapons, hate and discrimination, and proxy/unblocker services) and adds piracy sites. Global coverage with a focus on Turkish sites. Rebuilt several times daily. Attribution: Cat-Egory contributors.",
+                        HomeUrl = "https://cat-egory.org/feeds",
+                        IssuesUrl = "https://github.com/L4zyK0ala/Cat-Egory/issues",
+                        LicenseId = 24,
+                        Name = "Cat-Egory Business Filter (Hosts)",
+                        PolicyUrl = "https://cat-egory.org/accuracy",
+                        SubmissionUrl = "https://cat-egory.org/submit"
+                    },
+                    new
+                    {
+                        Id = 2912,
+                        Description = "Includes Cat-Egory Family Filter (confirmed security threats, adult content, gambling, illegal drugs, violence, weapons, hate and discrimination, and proxy/unblocker services) and adds piracy sites. Global coverage with a focus on Turkish sites. Rebuilt several times daily. Attribution: Cat-Egory contributors.",
+                        HomeUrl = "https://cat-egory.org/feeds",
+                        IssuesUrl = "https://github.com/L4zyK0ala/Cat-Egory/issues",
+                        LicenseId = 24,
+                        Name = "Cat-Egory Business Filter (Domains)",
+                        PolicyUrl = "https://cat-egory.org/accuracy",
+                        SubmissionUrl = "https://cat-egory.org/submit"
+                    },
+                    new
+                    {
+                        Id = 2913,
+                        Description = "Includes Cat-Egory Family Filter (confirmed security threats, adult content, gambling, illegal drugs, violence, weapons, hate and discrimination, and proxy/unblocker services) and adds piracy sites. Global coverage with a focus on Turkish sites. Rebuilt several times daily. Attribution: Cat-Egory contributors.",
+                        HomeUrl = "https://cat-egory.org/feeds",
+                        IssuesUrl = "https://github.com/L4zyK0ala/Cat-Egory/issues",
+                        LicenseId = 24,
+                        Name = "Cat-Egory Business Filter (RPZ)",
+                        PolicyUrl = "https://cat-egory.org/accuracy",
+                        SubmissionUrl = "https://cat-egory.org/submit"
                     });
             });
 
@@ -26330,6 +26462,66 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                     {
                         FilterListId = 2898,
                         LanguageId = (short)37
+                    },
+                    new
+                    {
+                        FilterListId = 2902,
+                        LanguageId = (short)161
+                    },
+                    new
+                    {
+                        FilterListId = 2903,
+                        LanguageId = (short)161
+                    },
+                    new
+                    {
+                        FilterListId = 2904,
+                        LanguageId = (short)161
+                    },
+                    new
+                    {
+                        FilterListId = 2905,
+                        LanguageId = (short)161
+                    },
+                    new
+                    {
+                        FilterListId = 2906,
+                        LanguageId = (short)161
+                    },
+                    new
+                    {
+                        FilterListId = 2907,
+                        LanguageId = (short)161
+                    },
+                    new
+                    {
+                        FilterListId = 2908,
+                        LanguageId = (short)161
+                    },
+                    new
+                    {
+                        FilterListId = 2909,
+                        LanguageId = (short)161
+                    },
+                    new
+                    {
+                        FilterListId = 2910,
+                        LanguageId = (short)161
+                    },
+                    new
+                    {
+                        FilterListId = 2911,
+                        LanguageId = (short)161
+                    },
+                    new
+                    {
+                        FilterListId = 2912,
+                        LanguageId = (short)161
+                    },
+                    new
+                    {
+                        FilterListId = 2913,
+                        LanguageId = (short)161
                     });
             });
 
@@ -34617,6 +34809,66 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                     {
                         FilterListId = 2898,
                         MaintainerId = 228
+                    },
+                    new
+                    {
+                        FilterListId = 2902,
+                        MaintainerId = 229
+                    },
+                    new
+                    {
+                        FilterListId = 2903,
+                        MaintainerId = 229
+                    },
+                    new
+                    {
+                        FilterListId = 2904,
+                        MaintainerId = 229
+                    },
+                    new
+                    {
+                        FilterListId = 2905,
+                        MaintainerId = 229
+                    },
+                    new
+                    {
+                        FilterListId = 2906,
+                        MaintainerId = 229
+                    },
+                    new
+                    {
+                        FilterListId = 2907,
+                        MaintainerId = 229
+                    },
+                    new
+                    {
+                        FilterListId = 2908,
+                        MaintainerId = 229
+                    },
+                    new
+                    {
+                        FilterListId = 2909,
+                        MaintainerId = 229
+                    },
+                    new
+                    {
+                        FilterListId = 2910,
+                        MaintainerId = 229
+                    },
+                    new
+                    {
+                        FilterListId = 2911,
+                        MaintainerId = 229
+                    },
+                    new
+                    {
+                        FilterListId = 2912,
+                        MaintainerId = 229
+                    },
+                    new
+                    {
+                        FilterListId = 2913,
+                        MaintainerId = 229
                     });
             });
 
@@ -46649,6 +46901,66 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                     {
                         FilterListId = 2901,
                         SyntaxId = (short)2
+                    },
+                    new
+                    {
+                        FilterListId = 2902,
+                        SyntaxId = (short)47
+                    },
+                    new
+                    {
+                        FilterListId = 2903,
+                        SyntaxId = (short)54
+                    },
+                    new
+                    {
+                        FilterListId = 2904,
+                        SyntaxId = (short)2
+                    },
+                    new
+                    {
+                        FilterListId = 2905,
+                        SyntaxId = (short)25
+                    },
+                    new
+                    {
+                        FilterListId = 2906,
+                        SyntaxId = (short)47
+                    },
+                    new
+                    {
+                        FilterListId = 2907,
+                        SyntaxId = (short)54
+                    },
+                    new
+                    {
+                        FilterListId = 2908,
+                        SyntaxId = (short)2
+                    },
+                    new
+                    {
+                        FilterListId = 2909,
+                        SyntaxId = (short)25
+                    },
+                    new
+                    {
+                        FilterListId = 2910,
+                        SyntaxId = (short)47
+                    },
+                    new
+                    {
+                        FilterListId = 2911,
+                        SyntaxId = (short)54
+                    },
+                    new
+                    {
+                        FilterListId = 2912,
+                        SyntaxId = (short)2
+                    },
+                    new
+                    {
+                        FilterListId = 2913,
+                        SyntaxId = (short)25
                     });
             });
 
@@ -63846,6 +64158,366 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                     {
                         FilterListId = 2901,
                         TagId = 49
+                    },
+                    new
+                    {
+                        FilterListId = 2902,
+                        TagId = 6
+                    },
+                    new
+                    {
+                        FilterListId = 2902,
+                        TagId = 7
+                    },
+                    new
+                    {
+                        FilterListId = 2902,
+                        TagId = 47
+                    },
+                    new
+                    {
+                        FilterListId = 2903,
+                        TagId = 6
+                    },
+                    new
+                    {
+                        FilterListId = 2903,
+                        TagId = 7
+                    },
+                    new
+                    {
+                        FilterListId = 2903,
+                        TagId = 47
+                    },
+                    new
+                    {
+                        FilterListId = 2904,
+                        TagId = 6
+                    },
+                    new
+                    {
+                        FilterListId = 2904,
+                        TagId = 7
+                    },
+                    new
+                    {
+                        FilterListId = 2904,
+                        TagId = 47
+                    },
+                    new
+                    {
+                        FilterListId = 2905,
+                        TagId = 6
+                    },
+                    new
+                    {
+                        FilterListId = 2905,
+                        TagId = 7
+                    },
+                    new
+                    {
+                        FilterListId = 2905,
+                        TagId = 47
+                    },
+                    new
+                    {
+                        FilterListId = 2906,
+                        TagId = 6
+                    },
+                    new
+                    {
+                        FilterListId = 2906,
+                        TagId = 7
+                    },
+                    new
+                    {
+                        FilterListId = 2906,
+                        TagId = 11
+                    },
+                    new
+                    {
+                        FilterListId = 2906,
+                        TagId = 12
+                    },
+                    new
+                    {
+                        FilterListId = 2906,
+                        TagId = 17
+                    },
+                    new
+                    {
+                        FilterListId = 2906,
+                        TagId = 47
+                    },
+                    new
+                    {
+                        FilterListId = 2906,
+                        TagId = 49
+                    },
+                    new
+                    {
+                        FilterListId = 2907,
+                        TagId = 6
+                    },
+                    new
+                    {
+                        FilterListId = 2907,
+                        TagId = 7
+                    },
+                    new
+                    {
+                        FilterListId = 2907,
+                        TagId = 11
+                    },
+                    new
+                    {
+                        FilterListId = 2907,
+                        TagId = 12
+                    },
+                    new
+                    {
+                        FilterListId = 2907,
+                        TagId = 17
+                    },
+                    new
+                    {
+                        FilterListId = 2907,
+                        TagId = 47
+                    },
+                    new
+                    {
+                        FilterListId = 2907,
+                        TagId = 49
+                    },
+                    new
+                    {
+                        FilterListId = 2908,
+                        TagId = 6
+                    },
+                    new
+                    {
+                        FilterListId = 2908,
+                        TagId = 7
+                    },
+                    new
+                    {
+                        FilterListId = 2908,
+                        TagId = 11
+                    },
+                    new
+                    {
+                        FilterListId = 2908,
+                        TagId = 12
+                    },
+                    new
+                    {
+                        FilterListId = 2908,
+                        TagId = 17
+                    },
+                    new
+                    {
+                        FilterListId = 2908,
+                        TagId = 47
+                    },
+                    new
+                    {
+                        FilterListId = 2908,
+                        TagId = 49
+                    },
+                    new
+                    {
+                        FilterListId = 2909,
+                        TagId = 6
+                    },
+                    new
+                    {
+                        FilterListId = 2909,
+                        TagId = 7
+                    },
+                    new
+                    {
+                        FilterListId = 2909,
+                        TagId = 11
+                    },
+                    new
+                    {
+                        FilterListId = 2909,
+                        TagId = 12
+                    },
+                    new
+                    {
+                        FilterListId = 2909,
+                        TagId = 17
+                    },
+                    new
+                    {
+                        FilterListId = 2909,
+                        TagId = 47
+                    },
+                    new
+                    {
+                        FilterListId = 2909,
+                        TagId = 49
+                    },
+                    new
+                    {
+                        FilterListId = 2910,
+                        TagId = 6
+                    },
+                    new
+                    {
+                        FilterListId = 2910,
+                        TagId = 7
+                    },
+                    new
+                    {
+                        FilterListId = 2910,
+                        TagId = 11
+                    },
+                    new
+                    {
+                        FilterListId = 2910,
+                        TagId = 12
+                    },
+                    new
+                    {
+                        FilterListId = 2910,
+                        TagId = 17
+                    },
+                    new
+                    {
+                        FilterListId = 2910,
+                        TagId = 24
+                    },
+                    new
+                    {
+                        FilterListId = 2910,
+                        TagId = 47
+                    },
+                    new
+                    {
+                        FilterListId = 2910,
+                        TagId = 49
+                    },
+                    new
+                    {
+                        FilterListId = 2911,
+                        TagId = 6
+                    },
+                    new
+                    {
+                        FilterListId = 2911,
+                        TagId = 7
+                    },
+                    new
+                    {
+                        FilterListId = 2911,
+                        TagId = 11
+                    },
+                    new
+                    {
+                        FilterListId = 2911,
+                        TagId = 12
+                    },
+                    new
+                    {
+                        FilterListId = 2911,
+                        TagId = 17
+                    },
+                    new
+                    {
+                        FilterListId = 2911,
+                        TagId = 24
+                    },
+                    new
+                    {
+                        FilterListId = 2911,
+                        TagId = 47
+                    },
+                    new
+                    {
+                        FilterListId = 2911,
+                        TagId = 49
+                    },
+                    new
+                    {
+                        FilterListId = 2912,
+                        TagId = 6
+                    },
+                    new
+                    {
+                        FilterListId = 2912,
+                        TagId = 7
+                    },
+                    new
+                    {
+                        FilterListId = 2912,
+                        TagId = 11
+                    },
+                    new
+                    {
+                        FilterListId = 2912,
+                        TagId = 12
+                    },
+                    new
+                    {
+                        FilterListId = 2912,
+                        TagId = 17
+                    },
+                    new
+                    {
+                        FilterListId = 2912,
+                        TagId = 24
+                    },
+                    new
+                    {
+                        FilterListId = 2912,
+                        TagId = 47
+                    },
+                    new
+                    {
+                        FilterListId = 2912,
+                        TagId = 49
+                    },
+                    new
+                    {
+                        FilterListId = 2913,
+                        TagId = 6
+                    },
+                    new
+                    {
+                        FilterListId = 2913,
+                        TagId = 7
+                    },
+                    new
+                    {
+                        FilterListId = 2913,
+                        TagId = 11
+                    },
+                    new
+                    {
+                        FilterListId = 2913,
+                        TagId = 12
+                    },
+                    new
+                    {
+                        FilterListId = 2913,
+                        TagId = 17
+                    },
+                    new
+                    {
+                        FilterListId = 2913,
+                        TagId = 24
+                    },
+                    new
+                    {
+                        FilterListId = 2913,
+                        TagId = 47
+                    },
+                    new
+                    {
+                        FilterListId = 2913,
+                        TagId = 49
                     });
             });
 
@@ -66915,6 +67587,12 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                         Id = 228,
                         Name = "ThreatCluster",
                         Url = "https://threatcluster.io/"
+                    },
+                    new
+                    {
+                        Id = 229,
+                        Name = "L4zyK0ala",
+                        Url = "https://github.com/L4zyK0ala"
                     });
             });
 
@@ -67272,6 +67950,46 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                     {
                         IncludedInFilterListId = 2812,
                         IncludesFilterListId = 1490
+                    },
+                    new
+                    {
+                        IncludedInFilterListId = 2906,
+                        IncludesFilterListId = 2902
+                    },
+                    new
+                    {
+                        IncludedInFilterListId = 2907,
+                        IncludesFilterListId = 2903
+                    },
+                    new
+                    {
+                        IncludedInFilterListId = 2908,
+                        IncludesFilterListId = 2904
+                    },
+                    new
+                    {
+                        IncludedInFilterListId = 2909,
+                        IncludesFilterListId = 2905
+                    },
+                    new
+                    {
+                        IncludedInFilterListId = 2910,
+                        IncludesFilterListId = 2906
+                    },
+                    new
+                    {
+                        IncludedInFilterListId = 2911,
+                        IncludesFilterListId = 2907
+                    },
+                    new
+                    {
+                        IncludedInFilterListId = 2912,
+                        IncludesFilterListId = 2908
+                    },
+                    new
+                    {
+                        IncludedInFilterListId = 2913,
+                        IncludesFilterListId = 2909
                     });
             });
 
@@ -93287,6 +94005,102 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                                 Primariness = (short)1,
                                 SegmentNumber = (short)1,
                                 Url = "https://mindveto.app/downloads/domains.txt"
+                            },
+                            new
+                            {
+                                FilterListId = 2902,
+                                Id = 3311,
+                                Primariness = (short)1,
+                                SegmentNumber = (short)1,
+                                Url = "https://api.cat-egory.org/api/v1/feeds/profile-security.adblock"
+                            },
+                            new
+                            {
+                                FilterListId = 2903,
+                                Id = 3312,
+                                Primariness = (short)1,
+                                SegmentNumber = (short)1,
+                                Url = "https://api.cat-egory.org/api/v1/feeds/profile-security.hosts"
+                            },
+                            new
+                            {
+                                FilterListId = 2904,
+                                Id = 3313,
+                                Primariness = (short)1,
+                                SegmentNumber = (short)1,
+                                Url = "https://api.cat-egory.org/api/v1/feeds/profile-security.txt"
+                            },
+                            new
+                            {
+                                FilterListId = 2905,
+                                Id = 3314,
+                                Primariness = (short)1,
+                                SegmentNumber = (short)1,
+                                Url = "https://api.cat-egory.org/api/v1/feeds/profile-security.rpz"
+                            },
+                            new
+                            {
+                                FilterListId = 2906,
+                                Id = 3315,
+                                Primariness = (short)1,
+                                SegmentNumber = (short)1,
+                                Url = "https://api.cat-egory.org/api/v1/feeds/profile-family.adblock"
+                            },
+                            new
+                            {
+                                FilterListId = 2907,
+                                Id = 3316,
+                                Primariness = (short)1,
+                                SegmentNumber = (short)1,
+                                Url = "https://api.cat-egory.org/api/v1/feeds/profile-family.hosts"
+                            },
+                            new
+                            {
+                                FilterListId = 2908,
+                                Id = 3317,
+                                Primariness = (short)1,
+                                SegmentNumber = (short)1,
+                                Url = "https://api.cat-egory.org/api/v1/feeds/profile-family.txt"
+                            },
+                            new
+                            {
+                                FilterListId = 2909,
+                                Id = 3318,
+                                Primariness = (short)1,
+                                SegmentNumber = (short)1,
+                                Url = "https://api.cat-egory.org/api/v1/feeds/profile-family.rpz"
+                            },
+                            new
+                            {
+                                FilterListId = 2910,
+                                Id = 3319,
+                                Primariness = (short)1,
+                                SegmentNumber = (short)1,
+                                Url = "https://api.cat-egory.org/api/v1/feeds/profile-business.adblock"
+                            },
+                            new
+                            {
+                                FilterListId = 2911,
+                                Id = 3320,
+                                Primariness = (short)1,
+                                SegmentNumber = (short)1,
+                                Url = "https://api.cat-egory.org/api/v1/feeds/profile-business.hosts"
+                            },
+                            new
+                            {
+                                FilterListId = 2912,
+                                Id = 3321,
+                                Primariness = (short)1,
+                                SegmentNumber = (short)1,
+                                Url = "https://api.cat-egory.org/api/v1/feeds/profile-business.txt"
+                            },
+                            new
+                            {
+                                FilterListId = 2913,
+                                Id = 3322,
+                                Primariness = (short)1,
+                                SegmentNumber = (short)1,
+                                Url = "https://api.cat-egory.org/api/v1/feeds/profile-business.rpz"
                             });
                     });
 
