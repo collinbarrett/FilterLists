@@ -19009,5 +19009,125 @@
     "id": 2901,
     "licenseId": 45,
     "name": "Mindveto AI Blocklist (Domains)"
+  },
+  {
+    "description": "Blocks confirmed phishing, malware, scams, malicious downloads, command-and-control and look-alike domains. Global coverage with a focus on Turkish sites and Turkish-brand phishing. Rebuilt several times daily from Cat-Egory's open web-categorisation and threat database.",
+    "homeUrl": "https://cat-egory.org/feeds",
+    "id": 2902,
+    "issuesUrl": "https://github.com/L4zyK0ala/Cat-Egory/issues",
+    "licenseId": 28,
+    "name": "Cat-Egory Security Threats (Adblock)",
+    "policyUrl": "https://cat-egory.org/accuracy",
+    "submissionUrl": "https://cat-egory.org/submit"
+  },
+  {
+    "description": "Blocks confirmed phishing, malware, scams, malicious downloads, command-and-control and look-alike domains. Global coverage with a focus on Turkish sites and Turkish-brand phishing. Rebuilt several times daily from Cat-Egory's open web-categorisation and threat database.",
+    "homeUrl": "https://cat-egory.org/feeds",
+    "id": 2903,
+    "issuesUrl": "https://github.com/L4zyK0ala/Cat-Egory/issues",
+    "licenseId": 28,
+    "name": "Cat-Egory Security Threats (Hosts)",
+    "policyUrl": "https://cat-egory.org/accuracy",
+    "submissionUrl": "https://cat-egory.org/submit"
+  },
+  {
+    "description": "Blocks confirmed phishing, malware, scams, malicious downloads, command-and-control and look-alike domains. Global coverage with a focus on Turkish sites and Turkish-brand phishing. Rebuilt several times daily from Cat-Egory's open web-categorisation and threat database.",
+    "homeUrl": "https://cat-egory.org/feeds",
+    "id": 2904,
+    "issuesUrl": "https://github.com/L4zyK0ala/Cat-Egory/issues",
+    "licenseId": 28,
+    "name": "Cat-Egory Security Threats (Domains)",
+    "policyUrl": "https://cat-egory.org/accuracy",
+    "submissionUrl": "https://cat-egory.org/submit"
+  },
+  {
+    "description": "Blocks confirmed phishing, malware, scams, malicious downloads, command-and-control and look-alike domains. Global coverage with a focus on Turkish sites and Turkish-brand phishing. Rebuilt several times daily from Cat-Egory's open web-categorisation and threat database.",
+    "homeUrl": "https://cat-egory.org/feeds",
+    "id": 2905,
+    "issuesUrl": "https://github.com/L4zyK0ala/Cat-Egory/issues",
+    "licenseId": 28,
+    "name": "Cat-Egory Security Threats (RPZ)",
+    "policyUrl": "https://cat-egory.org/accuracy",
+    "submissionUrl": "https://cat-egory.org/submit"
+  },
+  {
+    "description": "Includes Cat-Egory Security Threats and blocks adult content, licensed and illegal gambling, illegal drugs, violence, weapons, hate and discrimination, and proxy/unblocker services. Global coverage with a focus on Turkish sites. Rebuilt several times daily. Attribution: Cat-Egory contributors.",
+    "homeUrl": "https://cat-egory.org/feeds",
+    "id": 2906,
+    "issuesUrl": "https://github.com/L4zyK0ala/Cat-Egory/issues",
+    "licenseId": 24,
+    "name": "Cat-Egory Family Filter (Adblock)",
+    "policyUrl": "https://cat-egory.org/accuracy",
+    "submissionUrl": "https://cat-egory.org/submit"
+  },
+  {
+    "description": "Includes Cat-Egory Security Threats and blocks adult content, licensed and illegal gambling, illegal drugs, violence, weapons, hate and discrimination, and proxy/unblocker services. Global coverage with a focus on Turkish sites. Rebuilt several times daily. Attribution: Cat-Egory contributors.",
+    "homeUrl": "https://cat-egory.org/feeds",
+    "id": 2907,
+    "issuesUrl": "https://github.com/L4zyK0ala/Cat-Egory/issues",
+    "licenseId": 24,
+    "name": "Cat-Egory Family Filter (Hosts)",
+    "policyUrl": "https://cat-egory.org/accuracy",
+    "submissionUrl": "https://cat-egory.org/submit"
+  },
+  {
+    "description": "Includes Cat-Egory Security Threats and blocks adult content, licensed and illegal gambling, illegal drugs, violence, weapons, hate and discrimination, and proxy/unblocker services. Global coverage with a focus on Turkish sites. Rebuilt several times daily. Attribution: Cat-Egory contributors.",
+    "homeUrl": "https://cat-egory.org/feeds",
+    "id": 2908,
+    "issuesUrl": "https://github.com/L4zyK0ala/Cat-Egory/issues",
+    "licenseId": 24,
+    "name": "Cat-Egory Family Filter (Domains)",
+    "policyUrl": "https://cat-egory.org/accuracy",
+    "submissionUrl": "https://cat-egory.org/submit"
+  },
+  {
+    "description": "Includes Cat-Egory Security Threats and blocks adult content, licensed and illegal gambling, illegal drugs, violence, weapons, hate and discrimination, and proxy/unblocker services. Global coverage with a focus on Turkish sites. Rebuilt several times daily. Attribution: Cat-Egory contributors.",
+    "homeUrl": "https://cat-egory.org/feeds",
+    "id": 2909,
+    "issuesUrl": "https://github.com/L4zyK0ala/Cat-Egory/issues",
+    "licenseId": 24,
+    "name": "Cat-Egory Family Filter (RPZ)",
+    "policyUrl": "https://cat-egory.org/accuracy",
+    "submissionUrl": "https://cat-egory.org/submit"
+  },
+  {
+    "description": "Includes Cat-Egory Family Filter (confirmed security threats, adult content, gambling, illegal drugs, violence, weapons, hate and discrimination, and proxy/unblocker services) and adds piracy sites. Global coverage with a focus on Turkish sites. Rebuilt several times daily. Attribution: Cat-Egory contributors.",
+    "homeUrl": "https://cat-egory.org/feeds",
+    "id": 2910,
+    "issuesUrl": "https://github.com/L4zyK0ala/Cat-Egory/issues",
+    "licenseId": 24,
+    "name": "Cat-Egory Business Filter (Adblock)",
+    "policyUrl": "https://cat-egory.org/accuracy",
+    "submissionUrl": "https://cat-egory.org/submit"
+  },
+  {
+    "description": "Includes Cat-Egory Family Filter (confirmed security threats, adult content, gambling, illegal drugs, violence, weapons, hate and discrimination, and proxy/unblocker services) and adds piracy sites. Global coverage with a focus on Turkish sites. Rebuilt several times daily. Attribution: Cat-Egory contributors.",
+    "homeUrl": "https://cat-egory.org/feeds",
+    "id": 2911,
+    "issuesUrl": "https://github.com/L4zyK0ala/Cat-Egory/issues",
+    "licenseId": 24,
+    "name": "Cat-Egory Business Filter (Hosts)",
+    "policyUrl": "https://cat-egory.org/accuracy",
+    "submissionUrl": "https://cat-egory.org/submit"
+  },
+  {
+    "description": "Includes Cat-Egory Family Filter (confirmed security threats, adult content, gambling, illegal drugs, violence, weapons, hate and discrimination, and proxy/unblocker services) and adds piracy sites. Global coverage with a focus on Turkish sites. Rebuilt several times daily. Attribution: Cat-Egory contributors.",
+    "homeUrl": "https://cat-egory.org/feeds",
+    "id": 2912,
+    "issuesUrl": "https://github.com/L4zyK0ala/Cat-Egory/issues",
+    "licenseId": 24,
+    "name": "Cat-Egory Business Filter (Domains)",
+    "policyUrl": "https://cat-egory.org/accuracy",
+    "submissionUrl": "https://cat-egory.org/submit"
+  },
+  {
+    "description": "Includes Cat-Egory Family Filter (confirmed security threats, adult content, gambling, illegal drugs, violence, weapons, hate and discrimination, and proxy/unblocker services) and adds piracy sites. Global coverage with a focus on Turkish sites. Rebuilt several times daily. Attribution: Cat-Egory contributors.",
+    "homeUrl": "https://cat-egory.org/feeds",
+    "id": 2913,
+    "issuesUrl": "https://github.com/L4zyK0ala/Cat-Egory/issues",
+    "licenseId": 24,
+    "name": "Cat-Egory Business Filter (RPZ)",
+    "policyUrl": "https://cat-egory.org/accuracy",
+    "submissionUrl": "https://cat-egory.org/submit"
   }
 ]
