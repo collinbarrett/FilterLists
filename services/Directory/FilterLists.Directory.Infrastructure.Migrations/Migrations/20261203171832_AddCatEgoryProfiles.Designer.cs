@@ -11,8 +11,8 @@ using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
 namespace FilterLists.Directory.Infrastructure.Migrations.Migrations;
 
 [DbContext(typeof(QueryDbContext))]
-[Migration("20261203151418_AddCatEgoryProfiles")]
-partial class _20261203151418_AddCatEgoryProfiles
+[Migration("20261203171832_AddCatEgoryProfiles")]
+partial class _20261203171832_AddCatEgoryProfiles
 {
     /// <inheritdoc />
     protected override void BuildTargetModel(ModelBuilder modelBuilder)
@@ -64235,11 +64235,6 @@ partial class _20261203151418_AddCatEgoryProfiles
                     new
                     {
                         FilterListId = 2906,
-                        TagId = 12
-                    },
-                    new
-                    {
-                        FilterListId = 2906,
                         TagId = 17
                     },
                     new
@@ -64270,11 +64265,6 @@ partial class _20261203151418_AddCatEgoryProfiles
                     new
                     {
                         FilterListId = 2907,
-                        TagId = 12
-                    },
-                    new
-                    {
-                        FilterListId = 2907,
                         TagId = 17
                     },
                     new
@@ -64301,11 +64291,6 @@ partial class _20261203151418_AddCatEgoryProfiles
                     {
                         FilterListId = 2908,
                         TagId = 11
-                    },
-                    new
-                    {
-                        FilterListId = 2908,
-                        TagId = 12
                     },
                     new
                     {
@@ -64340,11 +64325,6 @@ partial class _20261203151418_AddCatEgoryProfiles
                     new
                     {
                         FilterListId = 2909,
-                        TagId = 12
-                    },
-                    new
-                    {
-                        FilterListId = 2909,
                         TagId = 17
                     },
                     new
@@ -64371,11 +64351,6 @@ partial class _20261203151418_AddCatEgoryProfiles
                     {
                         FilterListId = 2910,
                         TagId = 11
-                    },
-                    new
-                    {
-                        FilterListId = 2910,
-                        TagId = 12
                     },
                     new
                     {
@@ -64415,11 +64390,6 @@ partial class _20261203151418_AddCatEgoryProfiles
                     new
                     {
                         FilterListId = 2911,
-                        TagId = 12
-                    },
-                    new
-                    {
-                        FilterListId = 2911,
                         TagId = 17
                     },
                     new
@@ -64455,11 +64425,6 @@ partial class _20261203151418_AddCatEgoryProfiles
                     new
                     {
                         FilterListId = 2912,
-                        TagId = 12
-                    },
-                    new
-                    {
-                        FilterListId = 2912,
                         TagId = 17
                     },
                     new
@@ -64491,11 +64456,6 @@ partial class _20261203151418_AddCatEgoryProfiles
                     {
                         FilterListId = 2913,
                         TagId = 11
-                    },
-                    new
-                    {
-                        FilterListId = 2913,
-                        TagId = 12
                     },
                     new
                     {

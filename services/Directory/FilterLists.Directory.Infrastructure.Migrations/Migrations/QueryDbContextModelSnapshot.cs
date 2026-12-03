@@ -15,7 +15,7 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
     // If you encounter a merge conflict in the line below, it means you need to
     // discard one of the migration branches and recreate its migrations on top of
     // the other branch. See https://aka.ms/efcore-docs-migrations-conflicts for more info.
-    public override string LastMigrationId => "20261203151418_AddCatEgoryProfiles";
+    public override string LastMigrationId => "20261203171832_AddCatEgoryProfiles";
 
     protected override void BuildModel(ModelBuilder modelBuilder)
     {
@@ -64237,11 +64237,6 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                     new
                     {
                         FilterListId = 2906,
-                        TagId = 12
-                    },
-                    new
-                    {
-                        FilterListId = 2906,
                         TagId = 17
                     },
                     new
@@ -64272,11 +64267,6 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                     new
                     {
                         FilterListId = 2907,
-                        TagId = 12
-                    },
-                    new
-                    {
-                        FilterListId = 2907,
                         TagId = 17
                     },
                     new
@@ -64303,11 +64293,6 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                     {
                         FilterListId = 2908,
                         TagId = 11
-                    },
-                    new
-                    {
-                        FilterListId = 2908,
-                        TagId = 12
                     },
                     new
                     {
@@ -64342,11 +64327,6 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                     new
                     {
                         FilterListId = 2909,
-                        TagId = 12
-                    },
-                    new
-                    {
-                        FilterListId = 2909,
                         TagId = 17
                     },
                     new
@@ -64373,11 +64353,6 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                     {
                         FilterListId = 2910,
                         TagId = 11
-                    },
-                    new
-                    {
-                        FilterListId = 2910,
-                        TagId = 12
                     },
                     new
                     {
@@ -64417,11 +64392,6 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                     new
                     {
                         FilterListId = 2911,
-                        TagId = 12
-                    },
-                    new
-                    {
-                        FilterListId = 2911,
                         TagId = 17
                     },
                     new
@@ -64457,11 +64427,6 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                     new
                     {
                         FilterListId = 2912,
-                        TagId = 12
-                    },
-                    new
-                    {
-                        FilterListId = 2912,
                         TagId = 17
                     },
                     new
@@ -64493,11 +64458,6 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                     {
                         FilterListId = 2913,
                         TagId = 11
-                    },
-                    new
-                    {
-                        FilterListId = 2913,
-                        TagId = 12
                     },
                     new
                     {
