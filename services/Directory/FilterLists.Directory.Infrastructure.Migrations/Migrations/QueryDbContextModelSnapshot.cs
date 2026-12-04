@@ -15,7 +15,7 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
     // If you encounter a merge conflict in the line below, it means you need to
     // discard one of the migration branches and recreate its migrations on top of
     // the other branch. See https://aka.ms/efcore-docs-migrations-conflicts for more info.
-    public override string LastMigrationId => "20261203171832_AddCatEgoryProfiles";
+    public override string LastMigrationId => "20261204003456_AddPacketTaleDefaultProtection";
 
     protected override void BuildModel(ModelBuilder modelBuilder)
     {
@@ -21635,6 +21635,15 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                         Name = "Cat-Egory Business Filter (RPZ)",
                         PolicyUrl = "https://cat-egory.org/accuracy",
                         SubmissionUrl = "https://cat-egory.org/submit"
+                    },
+                    new
+                    {
+                        Id = 2914,
+                        Description = "Ads, tracking, malware, and phishing domains compiled from upstream blocklists, with duplicates removed and entries grouped by category. Each source retains its own license; see https://blocklist.packettale.com/NOTICE.md. The compiler code is MIT.",
+                        HomeUrl = "https://blocklist.packettale.com/",
+                        IssuesUrl = "https://github.com/packettale/dns-blocklist/issues",
+                        LicenseId = 46,
+                        Name = "PacketTale Default Protection"
                     });
             });
 
@@ -34869,6 +34878,11 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                     {
                         FilterListId = 2913,
                         MaintainerId = 229
+                    },
+                    new
+                    {
+                        FilterListId = 2914,
+                        MaintainerId = 230
                     });
             });
 
@@ -46961,6 +46975,11 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                     {
                         FilterListId = 2913,
                         SyntaxId = (short)25
+                    },
+                    new
+                    {
+                        FilterListId = 2914,
+                        SyntaxId = (short)2
                     });
             });
 
@@ -64478,6 +64497,26 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                     {
                         FilterListId = 2913,
                         TagId = 49
+                    },
+                    new
+                    {
+                        FilterListId = 2914,
+                        TagId = 2
+                    },
+                    new
+                    {
+                        FilterListId = 2914,
+                        TagId = 3
+                    },
+                    new
+                    {
+                        FilterListId = 2914,
+                        TagId = 6
+                    },
+                    new
+                    {
+                        FilterListId = 2914,
+                        TagId = 7
                     });
             });
 
@@ -66113,6 +66152,15 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                         PermitsDistribution = false,
                         PermitsModification = false,
                         Url = "https://mindveto.app/downloads/LICENSE.txt"
+                    },
+                    new
+                    {
+                        Id = 46,
+                        Name = "Varies by Source",
+                        PermitsCommercialUse = false,
+                        PermitsDistribution = false,
+                        PermitsModification = false,
+                        Url = "https://blocklist.packettale.com/NOTICE.md"
                     });
             });
 
@@ -67553,6 +67601,12 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                         Id = 229,
                         Name = "L4zyK0ala",
                         Url = "https://github.com/L4zyK0ala"
+                    },
+                    new
+                    {
+                        Id = 230,
+                        Name = "PacketTale",
+                        Url = "https://packettale.com/"
                     });
             });
 
@@ -94061,6 +94115,14 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                                 Primariness = (short)1,
                                 SegmentNumber = (short)1,
                                 Url = "https://api.cat-egory.org/api/v1/feeds/profile-business.rpz"
+                            },
+                            new
+                            {
+                                FilterListId = 2914,
+                                Id = 3323,
+                                Primariness = (short)1,
+                                SegmentNumber = (short)1,
+                                Url = "https://blocklist.packettale.com/protection.domains.txt"
                             });
                     });
 

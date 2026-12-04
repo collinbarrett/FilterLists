@@ -19129,5 +19129,13 @@
     "name": "Cat-Egory Business Filter (RPZ)",
     "policyUrl": "https://cat-egory.org/accuracy",
     "submissionUrl": "https://cat-egory.org/submit"
+  },
+  {
+    "description": "Ads, tracking, malware, and phishing domains compiled from upstream blocklists, with duplicates removed and entries grouped by category. Each source retains its own license; see https://blocklist.packettale.com/NOTICE.md. The compiler code is MIT.",
+    "homeUrl": "https://blocklist.packettale.com",
+    "id": 2914,
+    "issuesUrl": "https://github.com/packettale/dns-blocklist/issues",
+    "licenseId": 46,
+    "name": "PacketTale Default Protection"
   }
 ]

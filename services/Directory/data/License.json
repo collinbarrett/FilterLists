@@ -352,5 +352,13 @@
     "permitsDistribution": false,
     "permitsModification": false,
     "url": "https://mindveto.app/downloads/LICENSE.txt"
+  },
+  {
+    "id": 46,
+    "name": "Varies by Source",
+    "permitsCommercialUse": false,
+    "permitsDistribution": false,
+    "permitsModification": false,
+    "url": "https://blocklist.packettale.com/NOTICE.md"
   }
 ]

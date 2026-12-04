@@ -18017,5 +18017,12 @@
     "primariness": 1,
     "segmentNumber": 1,
     "url": "https://api.cat-egory.org/api/v1/feeds/profile-business.rpz"
+  },
+  {
+    "filterListId": 2914,
+    "id": 3323,
+    "primariness": 1,
+    "segmentNumber": 1,
+    "url": "https://blocklist.packettale.com/protection.domains.txt"
   }
 ]
