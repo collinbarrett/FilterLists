@@ -15,7 +15,7 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
     // If you encounter a merge conflict in the line below, it means you need to
     // discard one of the migration branches and recreate its migrations on top of
     // the other branch. See https://aka.ms/efcore-docs-migrations-conflicts for more info.
-    public override string LastMigrationId => "20261204003456_AddPacketTaleDefaultProtection";
+    public override string LastMigrationId => "20261208004450_AddPayToBeFeaturedPublishers";
 
     protected override void BuildModel(ModelBuilder modelBuilder)
     {
@@ -21644,6 +21644,33 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                         IssuesUrl = "https://github.com/packettale/dns-blocklist/issues",
                         LicenseId = 46,
                         Name = "PacketTale Default Protection"
+                    },
+                    new
+                    {
+                        Id = 2915,
+                        Description = "Domains of publishers that sell awards and magazine features presented as earned. Entries are supported by emails received by project members or public sources. DNS blocking stops tracking images and links in these emails; mail-filter formats are also available.",
+                        HomeUrl = "https://github.com/glitch-in-the-box/pay-to-be-featured-publishers",
+                        IssuesUrl = "https://github.com/glitch-in-the-box/pay-to-be-featured-publishers/issues",
+                        LicenseId = 28,
+                        Name = "Pay-to-be-featured Publishers (Hosts)"
+                    },
+                    new
+                    {
+                        Id = 2916,
+                        Description = "Domains of publishers that sell awards and magazine features presented as earned. Entries are supported by emails received by project members or public sources. DNS blocking stops tracking images and links in these emails; mail-filter formats are also available.",
+                        HomeUrl = "https://github.com/glitch-in-the-box/pay-to-be-featured-publishers",
+                        IssuesUrl = "https://github.com/glitch-in-the-box/pay-to-be-featured-publishers/issues",
+                        LicenseId = 28,
+                        Name = "Pay-to-be-featured Publishers (Adblock)"
+                    },
+                    new
+                    {
+                        Id = 2917,
+                        Description = "Domains of publishers that sell awards and magazine features presented as earned. Entries are supported by emails received by project members or public sources. DNS blocking stops tracking images and links in these emails; mail-filter formats are also available.",
+                        HomeUrl = "https://github.com/glitch-in-the-box/pay-to-be-featured-publishers",
+                        IssuesUrl = "https://github.com/glitch-in-the-box/pay-to-be-featured-publishers/issues",
+                        LicenseId = 28,
+                        Name = "Pay-to-be-featured Publishers (Domains)"
                     });
             });
 
@@ -26531,6 +26558,21 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                     {
                         FilterListId = 2913,
                         LanguageId = (short)161
+                    },
+                    new
+                    {
+                        FilterListId = 2915,
+                        LanguageId = (short)37
+                    },
+                    new
+                    {
+                        FilterListId = 2916,
+                        LanguageId = (short)37
+                    },
+                    new
+                    {
+                        FilterListId = 2917,
+                        LanguageId = (short)37
                     });
             });
 
@@ -34883,6 +34925,21 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                     {
                         FilterListId = 2914,
                         MaintainerId = 230
+                    },
+                    new
+                    {
+                        FilterListId = 2915,
+                        MaintainerId = 231
+                    },
+                    new
+                    {
+                        FilterListId = 2916,
+                        MaintainerId = 231
+                    },
+                    new
+                    {
+                        FilterListId = 2917,
+                        MaintainerId = 231
                     });
             });
 
@@ -46979,6 +47036,31 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                     new
                     {
                         FilterListId = 2914,
+                        SyntaxId = (short)2
+                    },
+                    new
+                    {
+                        FilterListId = 2915,
+                        SyntaxId = (short)54
+                    },
+                    new
+                    {
+                        FilterListId = 2916,
+                        SyntaxId = (short)3
+                    },
+                    new
+                    {
+                        FilterListId = 2916,
+                        SyntaxId = (short)4
+                    },
+                    new
+                    {
+                        FilterListId = 2916,
+                        SyntaxId = (short)6
+                    },
+                    new
+                    {
+                        FilterListId = 2917,
                         SyntaxId = (short)2
                     });
             });
@@ -64517,6 +64599,51 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                     {
                         FilterListId = 2914,
                         TagId = 7
+                    },
+                    new
+                    {
+                        FilterListId = 2915,
+                        TagId = 3
+                    },
+                    new
+                    {
+                        FilterListId = 2915,
+                        TagId = 50
+                    },
+                    new
+                    {
+                        FilterListId = 2915,
+                        TagId = 51
+                    },
+                    new
+                    {
+                        FilterListId = 2916,
+                        TagId = 3
+                    },
+                    new
+                    {
+                        FilterListId = 2916,
+                        TagId = 50
+                    },
+                    new
+                    {
+                        FilterListId = 2916,
+                        TagId = 51
+                    },
+                    new
+                    {
+                        FilterListId = 2917,
+                        TagId = 3
+                    },
+                    new
+                    {
+                        FilterListId = 2917,
+                        TagId = 50
+                    },
+                    new
+                    {
+                        FilterListId = 2917,
+                        TagId = 51
                     });
             });
 
@@ -67607,6 +67734,12 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                         Id = 230,
                         Name = "PacketTale",
                         Url = "https://packettale.com/"
+                    },
+                    new
+                    {
+                        Id = 231,
+                        Name = "glitch-in-the-box",
+                        Url = "https://github.com/glitch-in-the-box"
                     });
             });
 
@@ -70111,6 +70244,18 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                         Id = 49,
                         Description = "Lists intended for parental control",
                         Name = "parental-control"
+                    },
+                    new
+                    {
+                        Id = 50,
+                        Description = "Blocks unsolicited bulk messages and their sources",
+                        Name = "spam"
+                    },
+                    new
+                    {
+                        Id = 51,
+                        Description = "Blocks deceptive offers and other scam resources",
+                        Name = "scam"
                     });
             });
 
@@ -94123,6 +94268,30 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                                 Primariness = (short)1,
                                 SegmentNumber = (short)1,
                                 Url = "https://blocklist.packettale.com/protection.domains.txt"
+                            },
+                            new
+                            {
+                                FilterListId = 2915,
+                                Id = 3324,
+                                Primariness = (short)1,
+                                SegmentNumber = (short)1,
+                                Url = "https://raw.githubusercontent.com/glitch-in-the-box/pay-to-be-featured-publishers/main/lists/hosts.txt"
+                            },
+                            new
+                            {
+                                FilterListId = 2916,
+                                Id = 3325,
+                                Primariness = (short)1,
+                                SegmentNumber = (short)1,
+                                Url = "https://raw.githubusercontent.com/glitch-in-the-box/pay-to-be-featured-publishers/main/lists/adblock.txt"
+                            },
+                            new
+                            {
+                                FilterListId = 2917,
+                                Id = 3326,
+                                Primariness = (short)1,
+                                SegmentNumber = (short)1,
+                                Url = "https://raw.githubusercontent.com/glitch-in-the-box/pay-to-be-featured-publishers/main/lists/domains.txt"
                             });
                     });
 

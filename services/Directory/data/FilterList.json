@@ -19137,5 +19137,29 @@
     "issuesUrl": "https://github.com/packettale/dns-blocklist/issues",
     "licenseId": 46,
     "name": "PacketTale Default Protection"
+  },
+  {
+    "description": "Domains of publishers that sell awards and magazine features presented as earned. Entries are supported by emails received by project members or public sources. DNS blocking stops tracking images and links in these emails; mail-filter formats are also available.",
+    "homeUrl": "https://github.com/glitch-in-the-box/pay-to-be-featured-publishers",
+    "id": 2915,
+    "issuesUrl": "https://github.com/glitch-in-the-box/pay-to-be-featured-publishers/issues",
+    "licenseId": 28,
+    "name": "Pay-to-be-featured Publishers (Hosts)"
+  },
+  {
+    "description": "Domains of publishers that sell awards and magazine features presented as earned. Entries are supported by emails received by project members or public sources. DNS blocking stops tracking images and links in these emails; mail-filter formats are also available.",
+    "homeUrl": "https://github.com/glitch-in-the-box/pay-to-be-featured-publishers",
+    "id": 2916,
+    "issuesUrl": "https://github.com/glitch-in-the-box/pay-to-be-featured-publishers/issues",
+    "licenseId": 28,
+    "name": "Pay-to-be-featured Publishers (Adblock)"
+  },
+  {
+    "description": "Domains of publishers that sell awards and magazine features presented as earned. Entries are supported by emails received by project members or public sources. DNS blocking stops tracking images and links in these emails; mail-filter formats are also available.",
+    "homeUrl": "https://github.com/glitch-in-the-box/pay-to-be-featured-publishers",
+    "id": 2917,
+    "issuesUrl": "https://github.com/glitch-in-the-box/pay-to-be-featured-publishers/issues",
+    "licenseId": 28,
+    "name": "Pay-to-be-featured Publishers (Domains)"
   }
 ]

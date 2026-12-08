@@ -18024,5 +18024,26 @@
     "primariness": 1,
     "segmentNumber": 1,
     "url": "https://blocklist.packettale.com/protection.domains.txt"
+  },
+  {
+    "filterListId": 2915,
+    "id": 3324,
+    "primariness": 1,
+    "segmentNumber": 1,
+    "url": "https://raw.githubusercontent.com/glitch-in-the-box/pay-to-be-featured-publishers/main/lists/hosts.txt"
+  },
+  {
+    "filterListId": 2916,
+    "id": 3325,
+    "primariness": 1,
+    "segmentNumber": 1,
+    "url": "https://raw.githubusercontent.com/glitch-in-the-box/pay-to-be-featured-publishers/main/lists/adblock.txt"
+  },
+  {
+    "filterListId": 2917,
+    "id": 3326,
+    "primariness": 1,
+    "segmentNumber": 1,
+    "url": "https://raw.githubusercontent.com/glitch-in-the-box/pay-to-be-featured-publishers/main/lists/domains.txt"
   }
 ]
