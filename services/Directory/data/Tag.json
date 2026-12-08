@@ -238,5 +238,15 @@
     "description": "Lists intended for parental control",
     "id": 49,
     "name": "parental-control"
+  },
+  {
+    "description": "Blocks unsolicited bulk messages and their sources",
+    "id": 50,
+    "name": "spam"
+  },
+  {
+    "description": "Blocks deceptive offers and other scam resources",
+    "id": 51,
+    "name": "scam"
   }
 ]
