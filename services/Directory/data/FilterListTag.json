@@ -14050,5 +14050,53 @@
   {
     "filterListId": 2917,
     "tagId": 51
+  },
+  {
+    "filterListId": 2918,
+    "tagId": 7
+  },
+  {
+    "filterListId": 2918,
+    "tagId": 47
+  },
+  {
+    "filterListId": 2918,
+    "tagId": 51
+  },
+  {
+    "filterListId": 2919,
+    "tagId": 7
+  },
+  {
+    "filterListId": 2919,
+    "tagId": 47
+  },
+  {
+    "filterListId": 2919,
+    "tagId": 51
+  },
+  {
+    "filterListId": 2920,
+    "tagId": 7
+  },
+  {
+    "filterListId": 2920,
+    "tagId": 47
+  },
+  {
+    "filterListId": 2920,
+    "tagId": 51
+  },
+  {
+    "filterListId": 2921,
+    "tagId": 7
+  },
+  {
+    "filterListId": 2921,
+    "tagId": 47
+  },
+  {
+    "filterListId": 2921,
+    "tagId": 51
   }
 ]
