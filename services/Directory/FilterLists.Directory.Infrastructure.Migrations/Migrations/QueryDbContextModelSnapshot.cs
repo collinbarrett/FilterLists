@@ -15,14 +15,14 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
     // If you encounter a merge conflict in the line below, it means you need to
     // discard one of the migration branches and recreate its migrations on top of
     // the other branch. See https://aka.ms/efcore-docs-migrations-conflicts for more info.
-    public override string LastMigrationId => "20261208004450_AddPayToBeFeaturedPublishers";
+    public override string LastMigrationId => "20261214150919_AddDragline";
 
     protected override void BuildModel(ModelBuilder modelBuilder)
     {
 #pragma warning disable 612, 618
         modelBuilder
             .UseCollation("Latin1_General_100_CI_AS_SC")
-            .HasAnnotation("ProductVersion", "11.0.0")
+            .HasAnnotation("ProductVersion", "11.0.1")
             .HasAnnotation("Relational:MaxIdentifierLength", 128);
 
         SqlServerModelBuilderExtensions.UseIdentityColumns(modelBuilder);
@@ -21671,6 +21671,46 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                         IssuesUrl = "https://github.com/glitch-in-the-box/pay-to-be-featured-publishers/issues",
                         LicenseId = 28,
                         Name = "Pay-to-be-featured Publishers (Domains)"
+                    },
+                    new
+                    {
+                        Id = 2918,
+                        Description = "Lookalike scam sites sourced from dated public reports. Host entries expire at most 180 days after the report date.",
+                        HomeUrl = "https://github.com/spider-rs/dragline",
+                        IssuesUrl = "https://github.com/spider-rs/dragline/issues",
+                        LicenseId = 28,
+                        Name = "Dragline (Hosts)",
+                        PolicyUrl = "https://github.com/spider-rs/dragline/blob/main/POLICY.md"
+                    },
+                    new
+                    {
+                        Id = 2919,
+                        Description = "Lookalike scam sites sourced from dated public reports. Host entries expire at most 180 days after the report date.",
+                        HomeUrl = "https://github.com/spider-rs/dragline",
+                        IssuesUrl = "https://github.com/spider-rs/dragline/issues",
+                        LicenseId = 28,
+                        Name = "Dragline (Domains)",
+                        PolicyUrl = "https://github.com/spider-rs/dragline/blob/main/POLICY.md"
+                    },
+                    new
+                    {
+                        Id = 2920,
+                        Description = "Lookalike scam sites sourced from dated public reports. Host entries expire at most 180 days after the report date.",
+                        HomeUrl = "https://github.com/spider-rs/dragline",
+                        IssuesUrl = "https://github.com/spider-rs/dragline/issues",
+                        LicenseId = 28,
+                        Name = "Dragline (Adblock)",
+                        PolicyUrl = "https://github.com/spider-rs/dragline/blob/main/POLICY.md"
+                    },
+                    new
+                    {
+                        Id = 2921,
+                        Description = "Lookalike scam sites sourced from dated public reports. Host entries expire at most 180 days after the report date.",
+                        HomeUrl = "https://github.com/spider-rs/dragline",
+                        IssuesUrl = "https://github.com/spider-rs/dragline/issues",
+                        LicenseId = 28,
+                        Name = "Dragline (RPZ)",
+                        PolicyUrl = "https://github.com/spider-rs/dragline/blob/main/POLICY.md"
                     });
             });
 
@@ -34940,6 +34980,26 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                     {
                         FilterListId = 2917,
                         MaintainerId = 231
+                    },
+                    new
+                    {
+                        FilterListId = 2918,
+                        MaintainerId = 232
+                    },
+                    new
+                    {
+                        FilterListId = 2919,
+                        MaintainerId = 232
+                    },
+                    new
+                    {
+                        FilterListId = 2920,
+                        MaintainerId = 232
+                    },
+                    new
+                    {
+                        FilterListId = 2921,
+                        MaintainerId = 232
                     });
             });
 
@@ -47062,6 +47122,36 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                     {
                         FilterListId = 2917,
                         SyntaxId = (short)2
+                    },
+                    new
+                    {
+                        FilterListId = 2918,
+                        SyntaxId = (short)54
+                    },
+                    new
+                    {
+                        FilterListId = 2919,
+                        SyntaxId = (short)2
+                    },
+                    new
+                    {
+                        FilterListId = 2920,
+                        SyntaxId = (short)3
+                    },
+                    new
+                    {
+                        FilterListId = 2920,
+                        SyntaxId = (short)4
+                    },
+                    new
+                    {
+                        FilterListId = 2920,
+                        SyntaxId = (short)6
+                    },
+                    new
+                    {
+                        FilterListId = 2921,
+                        SyntaxId = (short)25
                     });
             });
 
@@ -64644,6 +64734,66 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                     {
                         FilterListId = 2917,
                         TagId = 51
+                    },
+                    new
+                    {
+                        FilterListId = 2918,
+                        TagId = 7
+                    },
+                    new
+                    {
+                        FilterListId = 2918,
+                        TagId = 47
+                    },
+                    new
+                    {
+                        FilterListId = 2918,
+                        TagId = 51
+                    },
+                    new
+                    {
+                        FilterListId = 2919,
+                        TagId = 7
+                    },
+                    new
+                    {
+                        FilterListId = 2919,
+                        TagId = 47
+                    },
+                    new
+                    {
+                        FilterListId = 2919,
+                        TagId = 51
+                    },
+                    new
+                    {
+                        FilterListId = 2920,
+                        TagId = 7
+                    },
+                    new
+                    {
+                        FilterListId = 2920,
+                        TagId = 47
+                    },
+                    new
+                    {
+                        FilterListId = 2920,
+                        TagId = 51
+                    },
+                    new
+                    {
+                        FilterListId = 2921,
+                        TagId = 7
+                    },
+                    new
+                    {
+                        FilterListId = 2921,
+                        TagId = 47
+                    },
+                    new
+                    {
+                        FilterListId = 2921,
+                        TagId = 51
                     });
             });
 
@@ -67740,6 +67890,12 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                         Id = 231,
                         Name = "glitch-in-the-box",
                         Url = "https://github.com/glitch-in-the-box"
+                    },
+                    new
+                    {
+                        Id = 232,
+                        Name = "Spider",
+                        Url = "https://spider.cloud/"
                     });
             });
 
@@ -94292,6 +94448,38 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                                 Primariness = (short)1,
                                 SegmentNumber = (short)1,
                                 Url = "https://raw.githubusercontent.com/glitch-in-the-box/pay-to-be-featured-publishers/main/lists/domains.txt"
+                            },
+                            new
+                            {
+                                FilterListId = 2918,
+                                Id = 3327,
+                                Primariness = (short)1,
+                                SegmentNumber = (short)1,
+                                Url = "https://spider-rs.github.io/dragline/hosts.txt"
+                            },
+                            new
+                            {
+                                FilterListId = 2919,
+                                Id = 3328,
+                                Primariness = (short)1,
+                                SegmentNumber = (short)1,
+                                Url = "https://spider-rs.github.io/dragline/domains.txt"
+                            },
+                            new
+                            {
+                                FilterListId = 2920,
+                                Id = 3329,
+                                Primariness = (short)1,
+                                SegmentNumber = (short)1,
+                                Url = "https://spider-rs.github.io/dragline/adblock.txt"
+                            },
+                            new
+                            {
+                                FilterListId = 2921,
+                                Id = 3330,
+                                Primariness = (short)1,
+                                SegmentNumber = (short)1,
+                                Url = "https://spider-rs.github.io/dragline/rpz.txt"
                             });
                     });
 

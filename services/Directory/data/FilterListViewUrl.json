@@ -18045,5 +18045,33 @@
     "primariness": 1,
     "segmentNumber": 1,
     "url": "https://raw.githubusercontent.com/glitch-in-the-box/pay-to-be-featured-publishers/main/lists/domains.txt"
+  },
+  {
+    "filterListId": 2918,
+    "id": 3327,
+    "primariness": 1,
+    "segmentNumber": 1,
+    "url": "https://spider-rs.github.io/dragline/hosts.txt"
+  },
+  {
+    "filterListId": 2919,
+    "id": 3328,
+    "primariness": 1,
+    "segmentNumber": 1,
+    "url": "https://spider-rs.github.io/dragline/domains.txt"
+  },
+  {
+    "filterListId": 2920,
+    "id": 3329,
+    "primariness": 1,
+    "segmentNumber": 1,
+    "url": "https://spider-rs.github.io/dragline/adblock.txt"
+  },
+  {
+    "filterListId": 2921,
+    "id": 3330,
+    "primariness": 1,
+    "segmentNumber": 1,
+    "url": "https://spider-rs.github.io/dragline/rpz.txt"
   }
 ]
