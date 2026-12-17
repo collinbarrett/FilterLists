@@ -360,5 +360,13 @@
     "permitsDistribution": false,
     "permitsModification": false,
     "url": "https://blocklist.packettale.com/NOTICE.md"
+  },
+  {
+    "id": 47,
+    "name": "Maltrail Trails Community Data License 1.0",
+    "permitsCommercialUse": false,
+    "permitsDistribution": false,
+    "permitsModification": false,
+    "url": "https://github.com/stamparm/trails/blob/main/LICENSE.md"
   }
 ]

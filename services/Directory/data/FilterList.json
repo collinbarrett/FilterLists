@@ -12031,7 +12031,7 @@
     "homeUrl": "https://github.com/stamparm/maltrail",
     "id": 1908,
     "issuesUrl": "https://github.com/stamparm/maltrail/issues",
-    "licenseId": 2,
+    "licenseId": 47,
     "name": "Maltrail - Potentially Unwanted Applications"
   },
   {
@@ -13625,7 +13625,7 @@
     "homeUrl": "https://github.com/stamparm/maltrail",
     "id": 2181,
     "issuesUrl": "https://github.com/stamparm/maltrail/issues",
-    "licenseId": 2,
+    "licenseId": 47,
     "name": "Maltrail - Crypto Mining"
   },
   {
@@ -13633,7 +13633,7 @@
     "homeUrl": "https://github.com/stamparm/maltrail",
     "id": 2182,
     "issuesUrl": "https://github.com/stamparm/maltrail/issues",
-    "licenseId": 2,
+    "licenseId": 47,
     "name": "Maltrail - Dynamic Domains"
   },
   {
@@ -13641,7 +13641,7 @@
     "homeUrl": "https://github.com/stamparm/maltrail",
     "id": 2183,
     "issuesUrl": "https://github.com/stamparm/maltrail/issues",
-    "licenseId": 2,
+    "licenseId": 47,
     "name": "Maltrail - Rogue DNS"
   },
   {
@@ -13649,7 +13649,7 @@
     "homeUrl": "https://github.com/stamparm/maltrail",
     "id": 2184,
     "issuesUrl": "https://github.com/stamparm/maltrail/issues",
-    "licenseId": 2,
+    "licenseId": 47,
     "name": "Maltrail - MagentoCore"
   },
   {
@@ -13939,10 +13939,10 @@
     "policyUrl": "https://kb.adguard.com/en/general/adguard-filter-policy"
   },
   {
-    "homeUrl": "https://github.com/stamparm/aux",
+    "homeUrl": "https://github.com/stamparm/trails",
     "id": 2215,
-    "issuesUrl": "https://github.com/stamparm/aux/issues",
-    "licenseId": 5,
+    "issuesUrl": "https://github.com/stamparm/trails/issues",
+    "licenseId": 47,
     "name": "Maltrail - Malware Domains"
   },
   {
@@ -16323,21 +16323,21 @@
     "homeUrl": "https://github.com/stamparm/maltrail",
     "id": 2551,
     "issuesUrl": "https://github.com/stamparm/maltrail/issues",
-    "licenseId": 2,
+    "licenseId": 47,
     "name": "Maltrail - I2P"
   },
   {
     "homeUrl": "https://github.com/stamparm/maltrail",
     "id": 2552,
     "issuesUrl": "https://github.com/stamparm/maltrail/issues",
-    "licenseId": 2,
+    "licenseId": 47,
     "name": "Maltrail - IP info"
   },
   {
     "homeUrl": "https://github.com/stamparm/maltrail",
     "id": 2553,
     "issuesUrl": "https://github.com/stamparm/maltrail/issues",
-    "licenseId": 2,
+    "licenseId": 47,
     "name": "Maltrail - Parking sites"
   },
   {
