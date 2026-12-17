@@ -366,7 +366,7 @@
     "name": "Maltrail Trails Community Data License 1.0",
     "permitsCommercialUse": false,
     "permitsDistribution": false,
-    "permitsModification": false,
+    "permitsModification": true,
     "url": "https://github.com/stamparm/trails/blob/main/LICENSE.md"
   }
 ]
