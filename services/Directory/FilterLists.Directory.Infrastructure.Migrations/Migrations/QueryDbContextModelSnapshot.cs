@@ -15,7 +15,7 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
     // If you encounter a merge conflict in the line below, it means you need to
     // discard one of the migration branches and recreate its migrations on top of
     // the other branch. See https://aka.ms/efcore-docs-migrations-conflicts for more info.
-    public override string LastMigrationId => "20261214150919_AddDragline";
+    public override string LastMigrationId => "20261217203233_UpdateMaltrailTrails";
 
     protected override void BuildModel(ModelBuilder modelBuilder)
     {
@@ -13671,7 +13671,7 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                         Description = "Maltrail is a malicious traffic detection system, utilizing publicly available (black)lists containing malicious and/or generally suspicious trails, along with static trails compiled from various AV reports and custom user defined lists.",
                         HomeUrl = "https://github.com/stamparm/maltrail",
                         IssuesUrl = "https://github.com/stamparm/maltrail/issues",
-                        LicenseId = 2,
+                        LicenseId = 47,
                         Name = "Maltrail - Potentially Unwanted Applications"
                     },
                     new
@@ -15471,7 +15471,7 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                         Description = "Maltrail is a malicious traffic detection system, utilizing publicly available (black)lists containing malicious and/or generally suspicious trails, along with static trails compiled from various AV reports and custom user defined lists.",
                         HomeUrl = "https://github.com/stamparm/maltrail",
                         IssuesUrl = "https://github.com/stamparm/maltrail/issues",
-                        LicenseId = 2,
+                        LicenseId = 47,
                         Name = "Maltrail - Crypto Mining"
                     },
                     new
@@ -15480,7 +15480,7 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                         Description = "Maltrail is a malicious traffic detection system, utilizing publicly available (black)lists containing malicious and/or generally suspicious trails, along with static trails compiled from various AV reports and custom user defined lists.",
                         HomeUrl = "https://github.com/stamparm/maltrail",
                         IssuesUrl = "https://github.com/stamparm/maltrail/issues",
-                        LicenseId = 2,
+                        LicenseId = 47,
                         Name = "Maltrail - Dynamic Domains"
                     },
                     new
@@ -15489,7 +15489,7 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                         Description = "Maltrail is a malicious traffic detection system, utilizing publicly available (black)lists containing malicious and/or generally suspicious trails, along with static trails compiled from various AV reports and custom user defined lists.",
                         HomeUrl = "https://github.com/stamparm/maltrail",
                         IssuesUrl = "https://github.com/stamparm/maltrail/issues",
-                        LicenseId = 2,
+                        LicenseId = 47,
                         Name = "Maltrail - Rogue DNS"
                     },
                     new
@@ -15498,7 +15498,7 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                         Description = "Maltrail is a malicious traffic detection system, utilizing publicly available (black)lists containing malicious and/or generally suspicious trails, along with static trails compiled from various AV reports and custom user defined lists.",
                         HomeUrl = "https://github.com/stamparm/maltrail",
                         IssuesUrl = "https://github.com/stamparm/maltrail/issues",
-                        LicenseId = 2,
+                        LicenseId = 47,
                         Name = "Maltrail - MagentoCore"
                     },
                     new
@@ -15820,9 +15820,9 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                     new
                     {
                         Id = 2215,
-                        HomeUrl = "https://github.com/stamparm/aux",
-                        IssuesUrl = "https://github.com/stamparm/aux/issues",
-                        LicenseId = 5,
+                        HomeUrl = "https://github.com/stamparm/trails",
+                        IssuesUrl = "https://github.com/stamparm/trails/issues",
+                        LicenseId = 47,
                         Name = "Maltrail - Malware Domains"
                     },
                     new
@@ -18491,7 +18491,7 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                         Id = 2551,
                         HomeUrl = "https://github.com/stamparm/maltrail",
                         IssuesUrl = "https://github.com/stamparm/maltrail/issues",
-                        LicenseId = 2,
+                        LicenseId = 47,
                         Name = "Maltrail - I2P"
                     },
                     new
@@ -18499,7 +18499,7 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                         Id = 2552,
                         HomeUrl = "https://github.com/stamparm/maltrail",
                         IssuesUrl = "https://github.com/stamparm/maltrail/issues",
-                        LicenseId = 2,
+                        LicenseId = 47,
                         Name = "Maltrail - IP info"
                     },
                     new
@@ -18507,7 +18507,7 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                         Id = 2553,
                         HomeUrl = "https://github.com/stamparm/maltrail",
                         IssuesUrl = "https://github.com/stamparm/maltrail/issues",
-                        LicenseId = 2,
+                        LicenseId = 47,
                         Name = "Maltrail - Parking sites"
                     },
                     new
@@ -66438,6 +66438,15 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                         PermitsDistribution = false,
                         PermitsModification = false,
                         Url = "https://blocklist.packettale.com/NOTICE.md"
+                    },
+                    new
+                    {
+                        Id = 47,
+                        Name = "Maltrail Trails Community Data License 1.0",
+                        PermitsCommercialUse = false,
+                        PermitsDistribution = false,
+                        PermitsModification = false,
+                        Url = "https://github.com/stamparm/trails/blob/main/LICENSE.md"
                     });
             });
 
@@ -85263,7 +85272,7 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                                 Id = 1977,
                                 Primariness = (short)1,
                                 SegmentNumber = (short)0,
-                                Url = "https://raw.githubusercontent.com/stamparm/maltrail/master/trails/static/suspicious/pua.txt"
+                                Url = "https://raw.githubusercontent.com/stamparm/trails/refs/heads/main/suspicious/pua.txt"
                             },
                             new
                             {
@@ -87407,7 +87416,7 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                                 Id = 2320,
                                 Primariness = (short)1,
                                 SegmentNumber = (short)0,
-                                Url = "https://raw.githubusercontent.com/stamparm/maltrail/master/trails/static/suspicious/crypto_mining.txt"
+                                Url = "https://raw.githubusercontent.com/stamparm/trails/refs/heads/main/suspicious/crypto_mining.txt"
                             },
                             new
                             {
@@ -87415,7 +87424,7 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                                 Id = 2321,
                                 Primariness = (short)1,
                                 SegmentNumber = (short)0,
-                                Url = "https://raw.githubusercontent.com/stamparm/maltrail/master/trails/static/suspicious/dynamic_domain.txt"
+                                Url = "https://raw.githubusercontent.com/stamparm/trails/refs/heads/main/suspicious/dynamic_domain.txt"
                             },
                             new
                             {
@@ -87423,7 +87432,7 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                                 Id = 2322,
                                 Primariness = (short)1,
                                 SegmentNumber = (short)0,
-                                Url = "https://raw.githubusercontent.com/stamparm/maltrail/master/trails/static/suspicious/rogue_dns.txt"
+                                Url = "https://raw.githubusercontent.com/stamparm/trails/refs/heads/main/malicious/rogue_dns.txt"
                             },
                             new
                             {
@@ -87431,7 +87440,7 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                                 Id = 2323,
                                 Primariness = (short)1,
                                 SegmentNumber = (short)0,
-                                Url = "https://raw.githubusercontent.com/stamparm/maltrail/master/trails/static/malicious/magentocore.txt"
+                                Url = "https://raw.githubusercontent.com/stamparm/trails/refs/heads/main/malicious/magentocore.txt"
                             },
                             new
                             {
@@ -87679,7 +87688,7 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                                 Id = 2354,
                                 Primariness = (short)1,
                                 SegmentNumber = (short)0,
-                                Url = "https://raw.githubusercontent.com/stamparm/aux/master/maltrail-malware-domains.txt"
+                                Url = "https://raw.githubusercontent.com/stamparm/trails/blocklist/maltrail-malware-domains.txt"
                             },
                             new
                             {
@@ -90503,7 +90512,7 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                                 Id = 2771,
                                 Primariness = (short)1,
                                 SegmentNumber = (short)0,
-                                Url = "https://github.com/stamparm/maltrail/blob/master/trails/static/suspicious/i2p.txt"
+                                Url = "https://raw.githubusercontent.com/stamparm/trails/refs/heads/main/suspicious/i2p.txt"
                             },
                             new
                             {
@@ -90511,7 +90520,7 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                                 Id = 2772,
                                 Primariness = (short)1,
                                 SegmentNumber = (short)0,
-                                Url = "https://github.com/stamparm/maltrail/blob/master/trails/static/suspicious/ipinfo.txt"
+                                Url = "https://raw.githubusercontent.com/stamparm/trails/refs/heads/main/suspicious/ipinfo.txt"
                             },
                             new
                             {
@@ -90519,7 +90528,7 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                                 Id = 2773,
                                 Primariness = (short)1,
                                 SegmentNumber = (short)0,
-                                Url = "https://github.com/stamparm/maltrail/blob/master/trails/static/suspicious/parking_site.txt"
+                                Url = "https://raw.githubusercontent.com/stamparm/trails/refs/heads/main/suspicious/parking_site.txt"
                             },
                             new
                             {

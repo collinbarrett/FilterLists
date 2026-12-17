@@ -11086,7 +11086,7 @@
     "filterListId": 1908,
     "id": 1977,
     "primariness": 1,
-    "url": "https://raw.githubusercontent.com/stamparm/maltrail/master/trails/static/suspicious/pua.txt"
+    "url": "https://raw.githubusercontent.com/stamparm/trails/refs/heads/main/suspicious/pua.txt"
   },
   {
     "filterListId": 1909,
@@ -12694,25 +12694,25 @@
     "filterListId": 2181,
     "id": 2320,
     "primariness": 1,
-    "url": "https://raw.githubusercontent.com/stamparm/maltrail/master/trails/static/suspicious/crypto_mining.txt"
+    "url": "https://raw.githubusercontent.com/stamparm/trails/refs/heads/main/suspicious/crypto_mining.txt"
   },
   {
     "filterListId": 2182,
     "id": 2321,
     "primariness": 1,
-    "url": "https://raw.githubusercontent.com/stamparm/maltrail/master/trails/static/suspicious/dynamic_domain.txt"
+    "url": "https://raw.githubusercontent.com/stamparm/trails/refs/heads/main/suspicious/dynamic_domain.txt"
   },
   {
     "filterListId": 2183,
     "id": 2322,
     "primariness": 1,
-    "url": "https://raw.githubusercontent.com/stamparm/maltrail/master/trails/static/suspicious/rogue_dns.txt"
+    "url": "https://raw.githubusercontent.com/stamparm/trails/refs/heads/main/malicious/rogue_dns.txt"
   },
   {
     "filterListId": 2184,
     "id": 2323,
     "primariness": 1,
-    "url": "https://raw.githubusercontent.com/stamparm/maltrail/master/trails/static/malicious/magentocore.txt"
+    "url": "https://raw.githubusercontent.com/stamparm/trails/refs/heads/main/malicious/magentocore.txt"
   },
   {
     "filterListId": 2185,
@@ -12898,7 +12898,7 @@
     "filterListId": 2215,
     "id": 2354,
     "primariness": 1,
-    "url": "https://raw.githubusercontent.com/stamparm/aux/master/maltrail-malware-domains.txt"
+    "url": "https://raw.githubusercontent.com/stamparm/trails/blocklist/maltrail-malware-domains.txt"
   },
   {
     "filterListId": 2216,
@@ -15015,19 +15015,19 @@
     "filterListId": 2551,
     "id": 2771,
     "primariness": 1,
-    "url": "https://github.com/stamparm/maltrail/blob/master/trails/static/suspicious/i2p.txt"
+    "url": "https://raw.githubusercontent.com/stamparm/trails/refs/heads/main/suspicious/i2p.txt"
   },
   {
     "filterListId": 2552,
     "id": 2772,
     "primariness": 1,
-    "url": "https://github.com/stamparm/maltrail/blob/master/trails/static/suspicious/ipinfo.txt"
+    "url": "https://raw.githubusercontent.com/stamparm/trails/refs/heads/main/suspicious/ipinfo.txt"
   },
   {
     "filterListId": 2553,
     "id": 2773,
     "primariness": 1,
-    "url": "https://github.com/stamparm/maltrail/blob/master/trails/static/suspicious/parking_site.txt"
+    "url": "https://raw.githubusercontent.com/stamparm/trails/refs/heads/main/suspicious/parking_site.txt"
   },
   {
     "filterListId": 2554,
