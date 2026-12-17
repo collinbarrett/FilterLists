@@ -15,7 +15,7 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
     // If you encounter a merge conflict in the line below, it means you need to
     // discard one of the migration branches and recreate its migrations on top of
     // the other branch. See https://aka.ms/efcore-docs-migrations-conflicts for more info.
-    public override string LastMigrationId => "20261217203233_UpdateMaltrailTrails";
+    public override string LastMigrationId => "20261217204947_AllowMaltrailTrailsModification";
 
     protected override void BuildModel(ModelBuilder modelBuilder)
     {
@@ -66445,7 +66445,7 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                         Name = "Maltrail Trails Community Data License 1.0",
                         PermitsCommercialUse = false,
                         PermitsDistribution = false,
-                        PermitsModification = false,
+                        PermitsModification = true,
                         Url = "https://github.com/stamparm/trails/blob/main/LICENSE.md"
                     });
             });
