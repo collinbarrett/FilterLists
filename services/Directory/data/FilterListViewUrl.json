@@ -17750,14 +17750,14 @@
     "id": 3284,
     "primariness": 1,
     "segmentNumber": 1,
-    "url": "https://netapi.com/zf-api/f/compromised/domains/live/"
+    "url": "https://netapi.com/api2/netapi-compromised-domains.txt"
   },
   {
     "filterListId": 2877,
     "id": 3285,
     "primariness": 1,
     "segmentNumber": 1,
-    "url": "https://netapi.com/zf-api/f/compromised/ip/live/"
+    "url": "https://netapi.com/api2/netapi-compromised-ips.txt"
   },
   {
     "filterListId": 2878,
@@ -18073,5 +18073,19 @@
     "primariness": 1,
     "segmentNumber": 1,
     "url": "https://spider-rs.github.io/dragline/rpz.txt"
+  },
+  {
+    "filterListId": 2922,
+    "id": 3331,
+    "primariness": 1,
+    "segmentNumber": 1,
+    "url": "https://netapi.com/api2/netapi-adult-strict.txt"
+  },
+  {
+    "filterListId": 2923,
+    "id": 3332,
+    "primariness": 1,
+    "segmentNumber": 1,
+    "url": "https://netapi.com/api2/netapi-adult-extended.txt"
   }
 ]
