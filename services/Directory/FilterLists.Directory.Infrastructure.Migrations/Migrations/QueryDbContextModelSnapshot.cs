@@ -15,7 +15,7 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
     // If you encounter a merge conflict in the line below, it means you need to
     // discard one of the migration branches and recreate its migrations on top of
     // the other branch. See https://aka.ms/efcore-docs-migrations-conflicts for more info.
-    public override string LastMigrationId => "20261217204947_AllowMaltrailTrailsModification";
+    public override string LastMigrationId => "20261220201654_UpdateNetApiLists";
 
     protected override void BuildModel(ModelBuilder modelBuilder)
     {
@@ -21269,7 +21269,7 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                     new
                     {
                         Id = 2876,
-                        Description = "Domains seen in public malware, phishing and compromise feeds within the last 24 hours, one domain per line. Updated daily.",
+                        Description = "Domains identified by NetAPI on sinkhole name servers or related to confirmed phishing, and phishing domains confirmed by CERT Polska. One domain per line.",
                         HomeUrl = "https://netapi.com/compromised-urls/",
                         LicenseId = 24,
                         Name = "NetAPI Compromised Domains"
@@ -21711,6 +21711,22 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                         LicenseId = 28,
                         Name = "Dragline (RPZ)",
                         PolicyUrl = "https://github.com/spider-rs/dragline/blob/main/POLICY.md"
+                    },
+                    new
+                    {
+                        Id = 2922,
+                        Description = "Adult websites found by NetAPI's crawler on domain homepages when at least two signals agree, such as explicit wording, age gates, adult payment or advertising networks, or an RTA label. One domain per line, updated daily.",
+                        HomeUrl = "https://netapi.com/list-of-adult-websites/",
+                        LicenseId = 24,
+                        Name = "NetAPI Adult Websites (Strict)"
+                    },
+                    new
+                    {
+                        Id = 2923,
+                        Description = "The strict list plus domains with a single adult signal. Broader, for filtering where some false positives are acceptable. One domain per line, updated daily.",
+                        HomeUrl = "https://netapi.com/list-of-adult-websites/",
+                        LicenseId = 24,
+                        Name = "NetAPI Adult Websites (Extended)"
                     });
             });
 
@@ -35000,6 +35016,16 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                     {
                         FilterListId = 2921,
                         MaintainerId = 232
+                    },
+                    new
+                    {
+                        FilterListId = 2922,
+                        MaintainerId = 222
+                    },
+                    new
+                    {
+                        FilterListId = 2923,
+                        MaintainerId = 222
                     });
             });
 
@@ -47152,6 +47178,16 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                     {
                         FilterListId = 2921,
                         SyntaxId = (short)25
+                    },
+                    new
+                    {
+                        FilterListId = 2922,
+                        SyntaxId = (short)2
+                    },
+                    new
+                    {
+                        FilterListId = 2923,
+                        SyntaxId = (short)2
                     });
             });
 
@@ -64794,6 +64830,16 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                     {
                         FilterListId = 2921,
                         TagId = 51
+                    },
+                    new
+                    {
+                        FilterListId = 2922,
+                        TagId = 11
+                    },
+                    new
+                    {
+                        FilterListId = 2923,
+                        TagId = 11
                     });
             });
 
@@ -94120,7 +94166,7 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                                 Id = 3284,
                                 Primariness = (short)1,
                                 SegmentNumber = (short)1,
-                                Url = "https://netapi.com/zf-api/f/compromised/domains/live/"
+                                Url = "https://netapi.com/api2/netapi-compromised-domains.txt"
                             },
                             new
                             {
@@ -94128,7 +94174,7 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                                 Id = 3285,
                                 Primariness = (short)1,
                                 SegmentNumber = (short)1,
-                                Url = "https://netapi.com/zf-api/f/compromised/ip/live/"
+                                Url = "https://netapi.com/api2/netapi-compromised-ips.txt"
                             },
                             new
                             {
@@ -94489,6 +94535,22 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                                 Primariness = (short)1,
                                 SegmentNumber = (short)1,
                                 Url = "https://spider-rs.github.io/dragline/rpz.txt"
+                            },
+                            new
+                            {
+                                FilterListId = 2922,
+                                Id = 3331,
+                                Primariness = (short)1,
+                                SegmentNumber = (short)1,
+                                Url = "https://netapi.com/api2/netapi-adult-strict.txt"
+                            },
+                            new
+                            {
+                                FilterListId = 2923,
+                                Id = 3332,
+                                Primariness = (short)1,
+                                SegmentNumber = (short)1,
+                                Url = "https://netapi.com/api2/netapi-adult-extended.txt"
                             });
                     });
 

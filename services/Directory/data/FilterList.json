@@ -18799,7 +18799,7 @@
     "name": "vdbhb59's Hosts"
   },
   {
-    "description": "Domains seen in public malware, phishing and compromise feeds within the last 24 hours, one domain per line. Updated daily.",
+    "description": "Domains identified by NetAPI on sinkhole name servers or related to confirmed phishing, and phishing domains confirmed by CERT Polska. One domain per line.",
     "homeUrl": "https://netapi.com/compromised-urls/",
     "id": 2876,
     "licenseId": 24,
@@ -19197,5 +19197,19 @@
     "licenseId": 28,
     "name": "Dragline (RPZ)",
     "policyUrl": "https://github.com/spider-rs/dragline/blob/main/POLICY.md"
+  },
+  {
+    "description": "Adult websites found by NetAPI's crawler on domain homepages when at least two signals agree, such as explicit wording, age gates, adult payment or advertising networks, or an RTA label. One domain per line, updated daily.",
+    "homeUrl": "https://netapi.com/list-of-adult-websites/",
+    "id": 2922,
+    "licenseId": 24,
+    "name": "NetAPI Adult Websites (Strict)"
+  },
+  {
+    "description": "The strict list plus domains with a single adult signal. Broader, for filtering where some false positives are acceptable. One domain per line, updated daily.",
+    "homeUrl": "https://netapi.com/list-of-adult-websites/",
+    "id": 2923,
+    "licenseId": 24,
+    "name": "NetAPI Adult Websites (Extended)"
   }
 ]
