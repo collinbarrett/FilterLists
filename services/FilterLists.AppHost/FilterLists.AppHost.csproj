@@ -15,6 +15,7 @@
         <PackageReference Include="Microsoft.Bcl.Cryptography" Version="11.0.1" />
         <PackageReference Include="OpenTelemetry.Exporter.OpenTelemetryProtocol" Version="1.22.0" />
         <PackageReference Include="System.Security.Cryptography.Pkcs" Version="11.0.1" />
+        <PackageReference Include="YamlDotNet" Version="18.1.2" />
     </ItemGroup>
 
 </Project>
