@@ -14106,5 +14106,69 @@
   {
     "filterListId": 2923,
     "tagId": 11
+  },
+  {
+    "filterListId": 2924,
+    "tagId": 6
+  },
+  {
+    "filterListId": 2924,
+    "tagId": 7
+  },
+  {
+    "filterListId": 2924,
+    "tagId": 47
+  },
+  {
+    "filterListId": 2924,
+    "tagId": 51
+  },
+  {
+    "filterListId": 2925,
+    "tagId": 6
+  },
+  {
+    "filterListId": 2925,
+    "tagId": 7
+  },
+  {
+    "filterListId": 2925,
+    "tagId": 47
+  },
+  {
+    "filterListId": 2925,
+    "tagId": 51
+  },
+  {
+    "filterListId": 2926,
+    "tagId": 6
+  },
+  {
+    "filterListId": 2926,
+    "tagId": 7
+  },
+  {
+    "filterListId": 2926,
+    "tagId": 47
+  },
+  {
+    "filterListId": 2926,
+    "tagId": 51
+  },
+  {
+    "filterListId": 2927,
+    "tagId": 6
+  },
+  {
+    "filterListId": 2927,
+    "tagId": 7
+  },
+  {
+    "filterListId": 2927,
+    "tagId": 47
+  },
+  {
+    "filterListId": 2927,
+    "tagId": 51
   }
 ]

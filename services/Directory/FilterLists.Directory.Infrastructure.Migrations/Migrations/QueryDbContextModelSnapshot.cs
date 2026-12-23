@@ -15,7 +15,7 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
     // If you encounter a merge conflict in the line below, it means you need to
     // discard one of the migration branches and recreate its migrations on top of
     // the other branch. See https://aka.ms/efcore-docs-migrations-conflicts for more info.
-    public override string LastMigrationId => "20261220201654_UpdateNetApiLists";
+    public override string LastMigrationId => "20261223233351_AddTekushiBlocklist";
 
     protected override void BuildModel(ModelBuilder modelBuilder)
     {
@@ -21727,6 +21727,46 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                         HomeUrl = "https://netapi.com/list-of-adult-websites/",
                         LicenseId = 24,
                         Name = "NetAPI Adult Websites (Extended)"
+                    },
+                    new
+                    {
+                        Id = 2924,
+                        Description = "Daily updated list of live, high-confidence scam, phishing, malware and fake-pharmacy domains and URLs, supported by public evidence and re-checked before each update.",
+                        EmailAddress = "support@tekushi.com",
+                        HomeUrl = "https://www.tekushi.com/blocklist",
+                        IssuesUrl = "https://github.com/Laurent-Tekushi/tekushi-blocklist/issues",
+                        LicenseId = 24,
+                        Name = "Tekushi Blocklist (Hosts)"
+                    },
+                    new
+                    {
+                        Id = 2925,
+                        Description = "Daily updated list of live, high-confidence scam, phishing, malware and fake-pharmacy domains and URLs, supported by public evidence and re-checked before each update.",
+                        EmailAddress = "support@tekushi.com",
+                        HomeUrl = "https://www.tekushi.com/blocklist",
+                        IssuesUrl = "https://github.com/Laurent-Tekushi/tekushi-blocklist/issues",
+                        LicenseId = 24,
+                        Name = "Tekushi Blocklist (Domains)"
+                    },
+                    new
+                    {
+                        Id = 2926,
+                        Description = "Daily updated list of live, high-confidence scam, phishing, malware and fake-pharmacy domains and URLs, supported by public evidence and re-checked before each update.",
+                        EmailAddress = "support@tekushi.com",
+                        HomeUrl = "https://www.tekushi.com/blocklist",
+                        IssuesUrl = "https://github.com/Laurent-Tekushi/tekushi-blocklist/issues",
+                        LicenseId = 24,
+                        Name = "Tekushi Blocklist (Adblock)"
+                    },
+                    new
+                    {
+                        Id = 2927,
+                        Description = "Daily updated list of live, high-confidence scam, phishing, malware and fake-pharmacy domains and URLs, supported by public evidence and re-checked before each update.",
+                        EmailAddress = "support@tekushi.com",
+                        HomeUrl = "https://www.tekushi.com/blocklist",
+                        IssuesUrl = "https://github.com/Laurent-Tekushi/tekushi-blocklist/issues",
+                        LicenseId = 24,
+                        Name = "Tekushi Blocklist (URLs)"
                     });
             });
 
@@ -35026,6 +35066,26 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                     {
                         FilterListId = 2923,
                         MaintainerId = 222
+                    },
+                    new
+                    {
+                        FilterListId = 2924,
+                        MaintainerId = 233
+                    },
+                    new
+                    {
+                        FilterListId = 2925,
+                        MaintainerId = 233
+                    },
+                    new
+                    {
+                        FilterListId = 2926,
+                        MaintainerId = 233
+                    },
+                    new
+                    {
+                        FilterListId = 2927,
+                        MaintainerId = 233
                     });
             });
 
@@ -47188,6 +47248,36 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                     {
                         FilterListId = 2923,
                         SyntaxId = (short)2
+                    },
+                    new
+                    {
+                        FilterListId = 2924,
+                        SyntaxId = (short)54
+                    },
+                    new
+                    {
+                        FilterListId = 2925,
+                        SyntaxId = (short)2
+                    },
+                    new
+                    {
+                        FilterListId = 2926,
+                        SyntaxId = (short)3
+                    },
+                    new
+                    {
+                        FilterListId = 2926,
+                        SyntaxId = (short)4
+                    },
+                    new
+                    {
+                        FilterListId = 2926,
+                        SyntaxId = (short)6
+                    },
+                    new
+                    {
+                        FilterListId = 2927,
+                        SyntaxId = (short)8
                     });
             });
 
@@ -64840,6 +64930,86 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                     {
                         FilterListId = 2923,
                         TagId = 11
+                    },
+                    new
+                    {
+                        FilterListId = 2924,
+                        TagId = 6
+                    },
+                    new
+                    {
+                        FilterListId = 2924,
+                        TagId = 7
+                    },
+                    new
+                    {
+                        FilterListId = 2924,
+                        TagId = 47
+                    },
+                    new
+                    {
+                        FilterListId = 2924,
+                        TagId = 51
+                    },
+                    new
+                    {
+                        FilterListId = 2925,
+                        TagId = 6
+                    },
+                    new
+                    {
+                        FilterListId = 2925,
+                        TagId = 7
+                    },
+                    new
+                    {
+                        FilterListId = 2925,
+                        TagId = 47
+                    },
+                    new
+                    {
+                        FilterListId = 2925,
+                        TagId = 51
+                    },
+                    new
+                    {
+                        FilterListId = 2926,
+                        TagId = 6
+                    },
+                    new
+                    {
+                        FilterListId = 2926,
+                        TagId = 7
+                    },
+                    new
+                    {
+                        FilterListId = 2926,
+                        TagId = 47
+                    },
+                    new
+                    {
+                        FilterListId = 2926,
+                        TagId = 51
+                    },
+                    new
+                    {
+                        FilterListId = 2927,
+                        TagId = 6
+                    },
+                    new
+                    {
+                        FilterListId = 2927,
+                        TagId = 7
+                    },
+                    new
+                    {
+                        FilterListId = 2927,
+                        TagId = 47
+                    },
+                    new
+                    {
+                        FilterListId = 2927,
+                        TagId = 51
                     });
             });
 
@@ -67951,6 +68121,12 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                         Id = 232,
                         Name = "Spider",
                         Url = "https://spider.cloud/"
+                    },
+                    new
+                    {
+                        Id = 233,
+                        Name = "Tekushi",
+                        Url = "https://www.tekushi.com/"
                     });
             });
 
@@ -94551,6 +94727,38 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                                 Primariness = (short)1,
                                 SegmentNumber = (short)1,
                                 Url = "https://netapi.com/api2/netapi-adult-extended.txt"
+                            },
+                            new
+                            {
+                                FilterListId = 2924,
+                                Id = 3333,
+                                Primariness = (short)1,
+                                SegmentNumber = (short)1,
+                                Url = "https://raw.githubusercontent.com/Laurent-Tekushi/tekushi-blocklist/main/hosts.txt"
+                            },
+                            new
+                            {
+                                FilterListId = 2925,
+                                Id = 3334,
+                                Primariness = (short)1,
+                                SegmentNumber = (short)1,
+                                Url = "https://raw.githubusercontent.com/Laurent-Tekushi/tekushi-blocklist/main/domains.txt"
+                            },
+                            new
+                            {
+                                FilterListId = 2926,
+                                Id = 3335,
+                                Primariness = (short)1,
+                                SegmentNumber = (short)1,
+                                Url = "https://raw.githubusercontent.com/Laurent-Tekushi/tekushi-blocklist/main/adblock.txt"
+                            },
+                            new
+                            {
+                                FilterListId = 2927,
+                                Id = 3336,
+                                Primariness = (short)1,
+                                SegmentNumber = (short)1,
+                                Url = "https://raw.githubusercontent.com/Laurent-Tekushi/tekushi-blocklist/main/urls.txt"
                             });
                     });
 

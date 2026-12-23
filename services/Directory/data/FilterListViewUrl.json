@@ -18087,5 +18087,33 @@
     "primariness": 1,
     "segmentNumber": 1,
     "url": "https://netapi.com/api2/netapi-adult-extended.txt"
+  },
+  {
+    "filterListId": 2924,
+    "id": 3333,
+    "primariness": 1,
+    "segmentNumber": 1,
+    "url": "https://raw.githubusercontent.com/Laurent-Tekushi/tekushi-blocklist/main/hosts.txt"
+  },
+  {
+    "filterListId": 2925,
+    "id": 3334,
+    "primariness": 1,
+    "segmentNumber": 1,
+    "url": "https://raw.githubusercontent.com/Laurent-Tekushi/tekushi-blocklist/main/domains.txt"
+  },
+  {
+    "filterListId": 2926,
+    "id": 3335,
+    "primariness": 1,
+    "segmentNumber": 1,
+    "url": "https://raw.githubusercontent.com/Laurent-Tekushi/tekushi-blocklist/main/adblock.txt"
+  },
+  {
+    "filterListId": 2927,
+    "id": 3336,
+    "primariness": 1,
+    "segmentNumber": 1,
+    "url": "https://raw.githubusercontent.com/Laurent-Tekushi/tekushi-blocklist/main/urls.txt"
   }
 ]

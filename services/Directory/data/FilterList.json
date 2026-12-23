@@ -19211,5 +19211,41 @@
     "id": 2923,
     "licenseId": 24,
     "name": "NetAPI Adult Websites (Extended)"
+  },
+  {
+    "description": "Daily updated list of live, high-confidence scam, phishing, malware and fake-pharmacy domains and URLs, supported by public evidence and re-checked before each update.",
+    "emailAddress": "support@tekushi.com",
+    "homeUrl": "https://www.tekushi.com/blocklist",
+    "id": 2924,
+    "issuesUrl": "https://github.com/Laurent-Tekushi/tekushi-blocklist/issues",
+    "licenseId": 24,
+    "name": "Tekushi Blocklist (Hosts)"
+  },
+  {
+    "description": "Daily updated list of live, high-confidence scam, phishing, malware and fake-pharmacy domains and URLs, supported by public evidence and re-checked before each update.",
+    "emailAddress": "support@tekushi.com",
+    "homeUrl": "https://www.tekushi.com/blocklist",
+    "id": 2925,
+    "issuesUrl": "https://github.com/Laurent-Tekushi/tekushi-blocklist/issues",
+    "licenseId": 24,
+    "name": "Tekushi Blocklist (Domains)"
+  },
+  {
+    "description": "Daily updated list of live, high-confidence scam, phishing, malware and fake-pharmacy domains and URLs, supported by public evidence and re-checked before each update.",
+    "emailAddress": "support@tekushi.com",
+    "homeUrl": "https://www.tekushi.com/blocklist",
+    "id": 2926,
+    "issuesUrl": "https://github.com/Laurent-Tekushi/tekushi-blocklist/issues",
+    "licenseId": 24,
+    "name": "Tekushi Blocklist (Adblock)"
+  },
+  {
+    "description": "Daily updated list of live, high-confidence scam, phishing, malware and fake-pharmacy domains and URLs, supported by public evidence and re-checked before each update.",
+    "emailAddress": "support@tekushi.com",
+    "homeUrl": "https://www.tekushi.com/blocklist",
+    "id": 2927,
+    "issuesUrl": "https://github.com/Laurent-Tekushi/tekushi-blocklist/issues",
+    "licenseId": 24,
+    "name": "Tekushi Blocklist (URLs)"
   }
 ]
