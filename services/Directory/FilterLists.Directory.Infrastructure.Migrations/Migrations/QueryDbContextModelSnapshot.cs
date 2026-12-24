@@ -15,7 +15,7 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
     // If you encounter a merge conflict in the line below, it means you need to
     // discard one of the migration branches and recreate its migrations on top of
     // the other branch. See https://aka.ms/efcore-docs-migrations-conflicts for more info.
-    public override string LastMigrationId => "20261224174045_AddVetterBlocklists";
+    public override string LastMigrationId => "20261224175932_RemoveVetterCidrSyntax";
 
     protected override void BuildModel(ModelBuilder modelBuilder)
     {
@@ -47332,17 +47332,7 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                     new
                     {
                         FilterListId = 2928,
-                        SyntaxId = (short)34
-                    },
-                    new
-                    {
-                        FilterListId = 2928,
                         SyntaxId = (short)39
-                    },
-                    new
-                    {
-                        FilterListId = 2928,
-                        SyntaxId = (short)41
                     },
                     new
                     {
@@ -47351,18 +47341,8 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                     },
                     new
                     {
-                        FilterListId = 2929,
-                        SyntaxId = (short)34
-                    },
-                    new
-                    {
                         FilterListId = 2930,
                         SyntaxId = (short)39
-                    },
-                    new
-                    {
-                        FilterListId = 2930,
-                        SyntaxId = (short)41
                     });
             });
 
