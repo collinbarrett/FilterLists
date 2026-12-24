@@ -19247,5 +19247,32 @@
     "issuesUrl": "https://github.com/Laurent-Tekushi/tekushi-blocklist/issues",
     "licenseId": 24,
     "name": "Tekushi Blocklist (URLs)"
+  },
+  {
+    "description": "IP addresses seen attacking Vetter's own servers in the last 7 days: exploit probes, SSH, mail and admin login brute force, port scans and bad bots. Built from Vetter's own evidence, not a compilation of other lists. Rebuilt hourly; entries expire seven days after the last attack, and search engine crawlers, CDNs and large shared networks are never listed.",
+    "homeUrl": "https://vetter.sh",
+    "id": 2928,
+    "issuesUrl": "https://github.com/vetter-sh/vetter/issues",
+    "licenseId": 48,
+    "name": "Vetter",
+    "policyUrl": "https://vetter.sh/terms.html"
+  },
+  {
+    "description": "IPv4-only version of Vetter's 7-day IP blocklist.",
+    "homeUrl": "https://vetter.sh",
+    "id": 2929,
+    "issuesUrl": "https://github.com/vetter-sh/vetter/issues",
+    "licenseId": 48,
+    "name": "Vetter (IPv4)",
+    "policyUrl": "https://vetter.sh/terms.html"
+  },
+  {
+    "description": "IPv6-only version of Vetter's 7-day IP blocklist.",
+    "homeUrl": "https://vetter.sh",
+    "id": 2930,
+    "issuesUrl": "https://github.com/vetter-sh/vetter/issues",
+    "licenseId": 48,
+    "name": "Vetter (IPv6)",
+    "policyUrl": "https://vetter.sh/terms.html"
   }
 ]

@@ -248,5 +248,10 @@
     "description": "Blocks deceptive offers and other scam resources",
     "id": 51,
     "name": "scam"
+  },
+  {
+    "description": "Blocks malicious network traffic using IP addresses",
+    "id": 52,
+    "name": "firewall"
   }
 ]
