@@ -368,5 +368,13 @@
     "permitsDistribution": false,
     "permitsModification": true,
     "url": "https://github.com/stamparm/trails/blob/main/LICENSE.md"
+  },
+  {
+    "id": 48,
+    "name": "Vetter Terms of Use",
+    "permitsCommercialUse": true,
+    "permitsDistribution": false,
+    "permitsModification": false,
+    "url": "https://vetter.sh/terms.html"
   }
 ]

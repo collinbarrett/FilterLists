@@ -18115,5 +18115,26 @@
     "primariness": 1,
     "segmentNumber": 1,
     "url": "https://raw.githubusercontent.com/Laurent-Tekushi/tekushi-blocklist/main/urls.txt"
+  },
+  {
+    "filterListId": 2928,
+    "id": 3337,
+    "primariness": 1,
+    "segmentNumber": 1,
+    "url": "https://vetter.sh/lists/vetter-all-7d.txt"
+  },
+  {
+    "filterListId": 2929,
+    "id": 3338,
+    "primariness": 1,
+    "segmentNumber": 1,
+    "url": "https://vetter.sh/lists/vetter-all-7d.v4.txt"
+  },
+  {
+    "filterListId": 2930,
+    "id": 3339,
+    "primariness": 1,
+    "segmentNumber": 1,
+    "url": "https://vetter.sh/lists/vetter-all-7d.v6.txt"
   }
 ]
