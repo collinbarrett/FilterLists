@@ -15,7 +15,7 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
     // If you encounter a merge conflict in the line below, it means you need to
     // discard one of the migration branches and recreate its migrations on top of
     // the other branch. See https://aka.ms/efcore-docs-migrations-conflicts for more info.
-    public override string LastMigrationId => "20261223233351_AddTekushiBlocklist";
+    public override string LastMigrationId => "20261224174045_AddVetterBlocklists";
 
     protected override void BuildModel(ModelBuilder modelBuilder)
     {
@@ -21767,6 +21767,36 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                         IssuesUrl = "https://github.com/Laurent-Tekushi/tekushi-blocklist/issues",
                         LicenseId = 24,
                         Name = "Tekushi Blocklist (URLs)"
+                    },
+                    new
+                    {
+                        Id = 2928,
+                        Description = "IP addresses seen attacking Vetter's own servers in the last 7 days: exploit probes, SSH, mail and admin login brute force, port scans and bad bots. Built from Vetter's own evidence, not a compilation of other lists. Rebuilt hourly; entries expire seven days after the last attack, and search engine crawlers, CDNs and large shared networks are never listed.",
+                        HomeUrl = "https://vetter.sh/",
+                        IssuesUrl = "https://github.com/vetter-sh/vetter/issues",
+                        LicenseId = 48,
+                        Name = "Vetter",
+                        PolicyUrl = "https://vetter.sh/terms.html"
+                    },
+                    new
+                    {
+                        Id = 2929,
+                        Description = "IPv4-only version of Vetter's 7-day IP blocklist.",
+                        HomeUrl = "https://vetter.sh/",
+                        IssuesUrl = "https://github.com/vetter-sh/vetter/issues",
+                        LicenseId = 48,
+                        Name = "Vetter (IPv4)",
+                        PolicyUrl = "https://vetter.sh/terms.html"
+                    },
+                    new
+                    {
+                        Id = 2930,
+                        Description = "IPv6-only version of Vetter's 7-day IP blocklist.",
+                        HomeUrl = "https://vetter.sh/",
+                        IssuesUrl = "https://github.com/vetter-sh/vetter/issues",
+                        LicenseId = 48,
+                        Name = "Vetter (IPv6)",
+                        PolicyUrl = "https://vetter.sh/terms.html"
                     });
             });
 
@@ -35086,6 +35116,21 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                     {
                         FilterListId = 2927,
                         MaintainerId = 233
+                    },
+                    new
+                    {
+                        FilterListId = 2928,
+                        MaintainerId = 234
+                    },
+                    new
+                    {
+                        FilterListId = 2929,
+                        MaintainerId = 234
+                    },
+                    new
+                    {
+                        FilterListId = 2930,
+                        MaintainerId = 234
                     });
             });
 
@@ -47278,6 +47323,46 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                     {
                         FilterListId = 2927,
                         SyntaxId = (short)8
+                    },
+                    new
+                    {
+                        FilterListId = 2928,
+                        SyntaxId = (short)9
+                    },
+                    new
+                    {
+                        FilterListId = 2928,
+                        SyntaxId = (short)34
+                    },
+                    new
+                    {
+                        FilterListId = 2928,
+                        SyntaxId = (short)39
+                    },
+                    new
+                    {
+                        FilterListId = 2928,
+                        SyntaxId = (short)41
+                    },
+                    new
+                    {
+                        FilterListId = 2929,
+                        SyntaxId = (short)9
+                    },
+                    new
+                    {
+                        FilterListId = 2929,
+                        SyntaxId = (short)34
+                    },
+                    new
+                    {
+                        FilterListId = 2930,
+                        SyntaxId = (short)39
+                    },
+                    new
+                    {
+                        FilterListId = 2930,
+                        SyntaxId = (short)41
                     });
             });
 
@@ -65010,6 +65095,51 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                     {
                         FilterListId = 2927,
                         TagId = 51
+                    },
+                    new
+                    {
+                        FilterListId = 2928,
+                        TagId = 6
+                    },
+                    new
+                    {
+                        FilterListId = 2928,
+                        TagId = 47
+                    },
+                    new
+                    {
+                        FilterListId = 2928,
+                        TagId = 52
+                    },
+                    new
+                    {
+                        FilterListId = 2929,
+                        TagId = 6
+                    },
+                    new
+                    {
+                        FilterListId = 2929,
+                        TagId = 47
+                    },
+                    new
+                    {
+                        FilterListId = 2929,
+                        TagId = 52
+                    },
+                    new
+                    {
+                        FilterListId = 2930,
+                        TagId = 6
+                    },
+                    new
+                    {
+                        FilterListId = 2930,
+                        TagId = 47
+                    },
+                    new
+                    {
+                        FilterListId = 2930,
+                        TagId = 52
                     });
             });
 
@@ -66663,6 +66793,15 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                         PermitsDistribution = false,
                         PermitsModification = true,
                         Url = "https://github.com/stamparm/trails/blob/main/LICENSE.md"
+                    },
+                    new
+                    {
+                        Id = 48,
+                        Name = "Vetter Terms of Use",
+                        PermitsCommercialUse = true,
+                        PermitsDistribution = false,
+                        PermitsModification = false,
+                        Url = "https://vetter.sh/terms.html"
                     });
             });
 
@@ -68127,6 +68266,12 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                         Id = 233,
                         Name = "Tekushi",
                         Url = "https://www.tekushi.com/"
+                    },
+                    new
+                    {
+                        Id = 234,
+                        Name = "Hayden James",
+                        Url = "https://vetter.sh/"
                     });
             });
 
@@ -70643,6 +70788,12 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                         Id = 51,
                         Description = "Blocks deceptive offers and other scam resources",
                         Name = "scam"
+                    },
+                    new
+                    {
+                        Id = 52,
+                        Description = "Blocks malicious network traffic using IP addresses",
+                        Name = "firewall"
                     });
             });
 
@@ -94759,6 +94910,30 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                                 Primariness = (short)1,
                                 SegmentNumber = (short)1,
                                 Url = "https://raw.githubusercontent.com/Laurent-Tekushi/tekushi-blocklist/main/urls.txt"
+                            },
+                            new
+                            {
+                                FilterListId = 2928,
+                                Id = 3337,
+                                Primariness = (short)1,
+                                SegmentNumber = (short)1,
+                                Url = "https://vetter.sh/lists/vetter-all-7d.txt"
+                            },
+                            new
+                            {
+                                FilterListId = 2929,
+                                Id = 3338,
+                                Primariness = (short)1,
+                                SegmentNumber = (short)1,
+                                Url = "https://vetter.sh/lists/vetter-all-7d.v4.txt"
+                            },
+                            new
+                            {
+                                FilterListId = 2930,
+                                Id = 3339,
+                                Primariness = (short)1,
+                                SegmentNumber = (short)1,
+                                Url = "https://vetter.sh/lists/vetter-all-7d.v6.txt"
                             });
                     });
 
