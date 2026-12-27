@@ -15,7 +15,7 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
     // If you encounter a merge conflict in the line below, it means you need to
     // discard one of the migration branches and recreate its migrations on top of
     // the other branch. See https://aka.ms/efcore-docs-migrations-conflicts for more info.
-    public override string LastMigrationId => "20261224175932_RemoveVetterCidrSyntax";
+    public override string LastMigrationId => "20261227155905_AddFakeDownloadSites";
 
     protected override void BuildModel(ModelBuilder modelBuilder)
     {
@@ -21797,6 +21797,15 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                         LicenseId = 48,
                         Name = "Vetter (IPv6)",
                         PolicyUrl = "https://vetter.sh/terms.html"
+                    },
+                    new
+                    {
+                        Id = 2931,
+                        Description = "Domains that impersonate software projects, including some that spread malware. The project documents a public warning for each domain, usually from the affected project itself.",
+                        HomeUrl = "https://peteti-avinash.github.io/real-download/fake-sites/",
+                        IssuesUrl = "https://github.com/peteti-avinash/real-download/issues",
+                        LicenseId = 2,
+                        Name = "Fake Download Sites"
                     });
             });
 
@@ -35131,6 +35140,11 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                     {
                         FilterListId = 2930,
                         MaintainerId = 234
+                    },
+                    new
+                    {
+                        FilterListId = 2931,
+                        MaintainerId = 235
                     });
             });
 
@@ -47343,6 +47357,11 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                     {
                         FilterListId = 2930,
                         SyntaxId = (short)39
+                    },
+                    new
+                    {
+                        FilterListId = 2931,
+                        SyntaxId = (short)2
                     });
             });
 
@@ -65120,6 +65139,21 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                     {
                         FilterListId = 2930,
                         TagId = 52
+                    },
+                    new
+                    {
+                        FilterListId = 2931,
+                        TagId = 6
+                    },
+                    new
+                    {
+                        FilterListId = 2931,
+                        TagId = 47
+                    },
+                    new
+                    {
+                        FilterListId = 2931,
+                        TagId = 51
                     });
             });
 
@@ -68252,6 +68286,12 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                         Id = 234,
                         Name = "Hayden James",
                         Url = "https://vetter.sh/"
+                    },
+                    new
+                    {
+                        Id = 235,
+                        Name = "Avinash Peteti",
+                        Url = "https://github.com/peteti-avinash"
                     });
             });
 
@@ -94914,6 +94954,14 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                                 Primariness = (short)1,
                                 SegmentNumber = (short)1,
                                 Url = "https://vetter.sh/lists/vetter-all-7d.v6.txt"
+                            },
+                            new
+                            {
+                                FilterListId = 2931,
+                                Id = 3340,
+                                Primariness = (short)1,
+                                SegmentNumber = (short)1,
+                                Url = "https://peteti-avinash.github.io/real-download/fake-sites.txt"
                             });
                     });
 
