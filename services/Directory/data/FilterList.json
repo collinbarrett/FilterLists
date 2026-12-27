@@ -19274,5 +19274,13 @@
     "licenseId": 48,
     "name": "Vetter (IPv6)",
     "policyUrl": "https://vetter.sh/terms.html"
+  },
+  {
+    "description": "Domains that impersonate software projects, including some that spread malware. The project documents a public warning for each domain, usually from the affected project itself.",
+    "homeUrl": "https://peteti-avinash.github.io/real-download/fake-sites/",
+    "id": 2931,
+    "issuesUrl": "https://github.com/peteti-avinash/real-download/issues",
+    "licenseId": 2,
+    "name": "Fake Download Sites"
   }
 ]
