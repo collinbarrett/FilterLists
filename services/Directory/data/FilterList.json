@@ -1170,36 +1170,6 @@
     "name": "ABPindo"
   },
   {
-    "description": "Born from the need to block advertisements on the increasingly popular social network, this module is a great way to complete the protection offered by Adblock Plus and X Files during daily navigation. It may be associated with the main module of the X-Files or third-party lists.",
-    "donateUrl": "https://www.paypal.me/gioxx/5",
-    "forumUrl": "https://abpxfiles.uservoice.com/",
-    "homeUrl": "https://xfiles.noads.it/",
-    "id": 199,
-    "issuesUrl": "https://github.com/gioxx/xfiles/issues",
-    "licenseId": 9,
-    "name": "X Files: NoFacebookAds"
-  },
-  {
-    "description": "The module that serves to protect the user's navigation, seamlessly integrates to subscriptions already installed on your Adblock Plus.",
-    "donateUrl": "https://www.paypal.me/gioxx/5",
-    "forumUrl": "https://abpxfiles.uservoice.com/",
-    "homeUrl": "https://xfiles.noads.it/",
-    "id": 200,
-    "issuesUrl": "https://github.com/gioxx/xfiles/issues",
-    "licenseId": 9,
-    "name": "X Files: HWS Harmful WebSites"
-  },
-  {
-    "description": "Specific for Italian websites but with an eye also to the most visited international, is the main form and the list officially recognized (for Italy), perfectly compatible with AdBlock Plus.",
-    "donateUrl": "https://www.paypal.me/gioxx/5",
-    "forumUrl": "https://abpxfiles.uservoice.com/",
-    "homeUrl": "https://xfiles.noads.it/",
-    "id": 201,
-    "issuesUrl": "https://github.com/gioxx/xfiles/issues",
-    "licenseId": 9,
-    "name": "ABP X Files"
-  },
-  {
     "description": "Blocks Japanese regional advertisements and trackers.",
     "homeUrl": "https://github.com/k2jp/abp-japanese-filters",
     "id": 202,

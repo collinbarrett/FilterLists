@@ -15,7 +15,7 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
     // If you encounter a merge conflict in the line below, it means you need to
     // discard one of the migration branches and recreate its migrations on top of
     // the other branch. See https://aka.ms/efcore-docs-migrations-conflicts for more info.
-    public override string LastMigrationId => "20261227155905_AddFakeDownloadSites";
+    public override string LastMigrationId => "20261228144017_RemoveNoAdsXFiles";
 
     protected override void BuildModel(ModelBuilder modelBuilder)
     {
@@ -1469,39 +1469,6 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                         IssuesUrl = "https://github.com/ABPindo/indonesianadblockrules/issues",
                         LicenseId = 4,
                         Name = "ABPindo"
-                    },
-                    new
-                    {
-                        Id = 199,
-                        Description = "Born from the need to block advertisements on the increasingly popular social network, this module is a great way to complete the protection offered by Adblock Plus and X Files during daily navigation. It may be associated with the main module of the X-Files or third-party lists.",
-                        DonateUrl = "https://www.paypal.me/gioxx/5",
-                        ForumUrl = "https://abpxfiles.uservoice.com/",
-                        HomeUrl = "https://xfiles.noads.it/",
-                        IssuesUrl = "https://github.com/gioxx/xfiles/issues",
-                        LicenseId = 9,
-                        Name = "X Files: NoFacebookAds"
-                    },
-                    new
-                    {
-                        Id = 200,
-                        Description = "The module that serves to protect the user's navigation, seamlessly integrates to subscriptions already installed on your Adblock Plus.",
-                        DonateUrl = "https://www.paypal.me/gioxx/5",
-                        ForumUrl = "https://abpxfiles.uservoice.com/",
-                        HomeUrl = "https://xfiles.noads.it/",
-                        IssuesUrl = "https://github.com/gioxx/xfiles/issues",
-                        LicenseId = 9,
-                        Name = "X Files: HWS Harmful WebSites"
-                    },
-                    new
-                    {
-                        Id = 201,
-                        Description = "Specific for Italian websites but with an eye also to the most visited international, is the main form and the list officially recognized (for Italy), perfectly compatible with AdBlock Plus.",
-                        DonateUrl = "https://www.paypal.me/gioxx/5",
-                        ForumUrl = "https://abpxfiles.uservoice.com/",
-                        HomeUrl = "https://xfiles.noads.it/",
-                        IssuesUrl = "https://github.com/gioxx/xfiles/issues",
-                        LicenseId = 9,
-                        Name = "ABP X Files"
                     },
                     new
                     {
@@ -22256,21 +22223,6 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                     },
                     new
                     {
-                        FilterListId = 199,
-                        LanguageId = (short)71
-                    },
-                    new
-                    {
-                        FilterListId = 200,
-                        LanguageId = (short)71
-                    },
-                    new
-                    {
-                        FilterListId = 201,
-                        LanguageId = (short)71
-                    },
-                    new
-                    {
                         FilterListId = 202,
                         LanguageId = (short)73
                     },
@@ -27240,21 +27192,6 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                     {
                         FilterListId = 197,
                         MaintainerId = 7
-                    },
-                    new
-                    {
-                        FilterListId = 199,
-                        MaintainerId = 133
-                    },
-                    new
-                    {
-                        FilterListId = 200,
-                        MaintainerId = 133
-                    },
-                    new
-                    {
-                        FilterListId = 201,
-                        MaintainerId = 133
                     },
                     new
                     {
@@ -35881,21 +35818,6 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                     new
                     {
                         FilterListId = 198,
-                        SyntaxId = (short)3
-                    },
-                    new
-                    {
-                        FilterListId = 199,
-                        SyntaxId = (short)3
-                    },
-                    new
-                    {
-                        FilterListId = 200,
-                        SyntaxId = (short)3
-                    },
-                    new
-                    {
-                        FilterListId = 201,
                         SyntaxId = (short)3
                     },
                     new
@@ -48718,21 +48640,6 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                     new
                     {
                         FilterListId = 198,
-                        TagId = 2
-                    },
-                    new
-                    {
-                        FilterListId = 199,
-                        TagId = 2
-                    },
-                    new
-                    {
-                        FilterListId = 200,
-                        TagId = 2
-                    },
-                    new
-                    {
-                        FilterListId = 201,
                         TagId = 2
                     },
                     new
@@ -68488,11 +68395,6 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                     new
                     {
                         IncludedInFilterListId = 331,
-                        IncludesFilterListId = 199
-                    },
-                    new
-                    {
-                        IncludedInFilterListId = 331,
                         IncludesFilterListId = 330
                     },
                     new
@@ -73154,78 +73056,6 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                                 Primariness = (short)3,
                                 SegmentNumber = (short)0,
                                 Url = "https://gitcdn.xyz/repo/ABPindo/indonesianadblockrules/master/subscriptions/abpindo.txt"
-                            },
-                            new
-                            {
-                                FilterListId = 199,
-                                Id = 293,
-                                Primariness = (short)1,
-                                SegmentNumber = (short)0,
-                                Url = "https://raw.githubusercontent.com/gioxx/xfiles/master/facebook.txt"
-                            },
-                            new
-                            {
-                                FilterListId = 199,
-                                Id = 294,
-                                Primariness = (short)2,
-                                SegmentNumber = (short)0,
-                                Url = "https://gitcdn.xyz/repo/gioxx/xfiles/master/facebook.txt"
-                            },
-                            new
-                            {
-                                FilterListId = 199,
-                                Id = 295,
-                                Primariness = (short)3,
-                                SegmentNumber = (short)0,
-                                Url = "https://rawcdn.githack.com/gioxx/xfiles/master/facebook.txt"
-                            },
-                            new
-                            {
-                                FilterListId = 200,
-                                Id = 296,
-                                Primariness = (short)1,
-                                SegmentNumber = (short)0,
-                                Url = "https://raw.githubusercontent.com/gioxx/xfiles/master/siteblock.txt"
-                            },
-                            new
-                            {
-                                FilterListId = 200,
-                                Id = 297,
-                                Primariness = (short)2,
-                                SegmentNumber = (short)0,
-                                Url = "https://gitcdn.xyz/repo/gioxx/xfiles/master/siteblock.txt"
-                            },
-                            new
-                            {
-                                FilterListId = 200,
-                                Id = 298,
-                                Primariness = (short)3,
-                                SegmentNumber = (short)0,
-                                Url = "https://rawcdn.githack.com/gioxx/xfiles/master/siteblock.txt"
-                            },
-                            new
-                            {
-                                FilterListId = 201,
-                                Id = 299,
-                                Primariness = (short)1,
-                                SegmentNumber = (short)0,
-                                Url = "https://raw.githubusercontent.com/gioxx/xfiles/master/filtri.txt"
-                            },
-                            new
-                            {
-                                FilterListId = 201,
-                                Id = 300,
-                                Primariness = (short)2,
-                                SegmentNumber = (short)0,
-                                Url = "https://gitcdn.xyz/repo/gioxx/xfiles/master/filtri.txt"
-                            },
-                            new
-                            {
-                                FilterListId = 201,
-                                Id = 301,
-                                Primariness = (short)3,
-                                SegmentNumber = (short)0,
-                                Url = "https://rawcdn.githack.com/gioxx/xfiles/master/filtri.txt"
                             },
                             new
                             {
