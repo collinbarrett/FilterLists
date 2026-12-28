@@ -1704,60 +1704,6 @@
     "url": "https://gitcdn.xyz/repo/ABPindo/indonesianadblockrules/master/subscriptions/abpindo.txt"
   },
   {
-    "filterListId": 199,
-    "id": 293,
-    "primariness": 1,
-    "url": "https://raw.githubusercontent.com/gioxx/xfiles/master/facebook.txt"
-  },
-  {
-    "filterListId": 199,
-    "id": 294,
-    "primariness": 2,
-    "url": "https://gitcdn.xyz/repo/gioxx/xfiles/master/facebook.txt"
-  },
-  {
-    "filterListId": 199,
-    "id": 295,
-    "primariness": 3,
-    "url": "https://rawcdn.githack.com/gioxx/xfiles/master/facebook.txt"
-  },
-  {
-    "filterListId": 200,
-    "id": 296,
-    "primariness": 1,
-    "url": "https://raw.githubusercontent.com/gioxx/xfiles/master/siteblock.txt"
-  },
-  {
-    "filterListId": 200,
-    "id": 297,
-    "primariness": 2,
-    "url": "https://gitcdn.xyz/repo/gioxx/xfiles/master/siteblock.txt"
-  },
-  {
-    "filterListId": 200,
-    "id": 298,
-    "primariness": 3,
-    "url": "https://rawcdn.githack.com/gioxx/xfiles/master/siteblock.txt"
-  },
-  {
-    "filterListId": 201,
-    "id": 299,
-    "primariness": 1,
-    "url": "https://raw.githubusercontent.com/gioxx/xfiles/master/filtri.txt"
-  },
-  {
-    "filterListId": 201,
-    "id": 300,
-    "primariness": 2,
-    "url": "https://gitcdn.xyz/repo/gioxx/xfiles/master/filtri.txt"
-  },
-  {
-    "filterListId": 201,
-    "id": 301,
-    "primariness": 3,
-    "url": "https://rawcdn.githack.com/gioxx/xfiles/master/filtri.txt"
-  },
-  {
     "filterListId": 202,
     "id": 302,
     "primariness": 1,
