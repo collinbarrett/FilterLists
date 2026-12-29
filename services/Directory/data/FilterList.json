@@ -19189,7 +19189,9 @@
     "id": 2924,
     "issuesUrl": "https://github.com/Laurent-Tekushi/tekushi-blocklist/issues",
     "licenseId": 24,
-    "name": "Tekushi Blocklist (Hosts)"
+    "name": "Tekushi Blocklist (Hosts)",
+    "policyUrl": "https://github.com/Laurent-Tekushi/tekushi-blocklist/blob/main/CONTRIBUTING.md",
+    "submissionUrl": "https://github.com/Laurent-Tekushi/tekushi-blocklist/issues/new?template=missing_threat.yml"
   },
   {
     "description": "Daily updated list of live, high-confidence scam, phishing, malware and fake-pharmacy domains and URLs, supported by public evidence and re-checked before each update.",
@@ -19198,7 +19200,9 @@
     "id": 2925,
     "issuesUrl": "https://github.com/Laurent-Tekushi/tekushi-blocklist/issues",
     "licenseId": 24,
-    "name": "Tekushi Blocklist (Domains)"
+    "name": "Tekushi Blocklist (Domains)",
+    "policyUrl": "https://github.com/Laurent-Tekushi/tekushi-blocklist/blob/main/CONTRIBUTING.md",
+    "submissionUrl": "https://github.com/Laurent-Tekushi/tekushi-blocklist/issues/new?template=missing_threat.yml"
   },
   {
     "description": "Daily updated list of live, high-confidence scam, phishing, malware and fake-pharmacy domains and URLs, supported by public evidence and re-checked before each update.",
@@ -19207,7 +19211,9 @@
     "id": 2926,
     "issuesUrl": "https://github.com/Laurent-Tekushi/tekushi-blocklist/issues",
     "licenseId": 24,
-    "name": "Tekushi Blocklist (Adblock)"
+    "name": "Tekushi Blocklist (Adblock)",
+    "policyUrl": "https://github.com/Laurent-Tekushi/tekushi-blocklist/blob/main/CONTRIBUTING.md",
+    "submissionUrl": "https://github.com/Laurent-Tekushi/tekushi-blocklist/issues/new?template=missing_threat.yml"
   },
   {
     "description": "Daily updated list of live, high-confidence scam, phishing, malware and fake-pharmacy domains and URLs, supported by public evidence and re-checked before each update.",
@@ -19216,7 +19222,9 @@
     "id": 2927,
     "issuesUrl": "https://github.com/Laurent-Tekushi/tekushi-blocklist/issues",
     "licenseId": 24,
-    "name": "Tekushi Blocklist (URLs)"
+    "name": "Tekushi Blocklist (URLs)",
+    "policyUrl": "https://github.com/Laurent-Tekushi/tekushi-blocklist/blob/main/CONTRIBUTING.md",
+    "submissionUrl": "https://github.com/Laurent-Tekushi/tekushi-blocklist/issues/new?template=missing_threat.yml"
   },
   {
     "description": "IP addresses seen attacking Vetter's own servers in the last 7 days: exploit probes, SSH, mail and admin login brute force, port scans and bad bots. Built from Vetter's own evidence, not a compilation of other lists. Rebuilt hourly; entries expire seven days after the last attack, and search engine crawlers, CDNs and large shared networks are never listed.",

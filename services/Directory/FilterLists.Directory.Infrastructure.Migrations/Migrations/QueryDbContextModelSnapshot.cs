@@ -15,7 +15,7 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
     // If you encounter a merge conflict in the line below, it means you need to
     // discard one of the migration branches and recreate its migrations on top of
     // the other branch. See https://aka.ms/efcore-docs-migrations-conflicts for more info.
-    public override string LastMigrationId => "20261228144017_RemoveNoAdsXFiles";
+    public override string LastMigrationId => "20261229184347_UpdateTekushiPolicyAndSubmissionUrls";
 
     protected override void BuildModel(ModelBuilder modelBuilder)
     {
@@ -21703,7 +21703,9 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                         HomeUrl = "https://www.tekushi.com/blocklist",
                         IssuesUrl = "https://github.com/Laurent-Tekushi/tekushi-blocklist/issues",
                         LicenseId = 24,
-                        Name = "Tekushi Blocklist (Hosts)"
+                        Name = "Tekushi Blocklist (Hosts)",
+                        PolicyUrl = "https://github.com/Laurent-Tekushi/tekushi-blocklist/blob/main/CONTRIBUTING.md",
+                        SubmissionUrl = "https://github.com/Laurent-Tekushi/tekushi-blocklist/issues/new?template=missing_threat.yml"
                     },
                     new
                     {
@@ -21713,7 +21715,9 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                         HomeUrl = "https://www.tekushi.com/blocklist",
                         IssuesUrl = "https://github.com/Laurent-Tekushi/tekushi-blocklist/issues",
                         LicenseId = 24,
-                        Name = "Tekushi Blocklist (Domains)"
+                        Name = "Tekushi Blocklist (Domains)",
+                        PolicyUrl = "https://github.com/Laurent-Tekushi/tekushi-blocklist/blob/main/CONTRIBUTING.md",
+                        SubmissionUrl = "https://github.com/Laurent-Tekushi/tekushi-blocklist/issues/new?template=missing_threat.yml"
                     },
                     new
                     {
@@ -21723,7 +21727,9 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                         HomeUrl = "https://www.tekushi.com/blocklist",
                         IssuesUrl = "https://github.com/Laurent-Tekushi/tekushi-blocklist/issues",
                         LicenseId = 24,
-                        Name = "Tekushi Blocklist (Adblock)"
+                        Name = "Tekushi Blocklist (Adblock)",
+                        PolicyUrl = "https://github.com/Laurent-Tekushi/tekushi-blocklist/blob/main/CONTRIBUTING.md",
+                        SubmissionUrl = "https://github.com/Laurent-Tekushi/tekushi-blocklist/issues/new?template=missing_threat.yml"
                     },
                     new
                     {
@@ -21733,7 +21739,9 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                         HomeUrl = "https://www.tekushi.com/blocklist",
                         IssuesUrl = "https://github.com/Laurent-Tekushi/tekushi-blocklist/issues",
                         LicenseId = 24,
-                        Name = "Tekushi Blocklist (URLs)"
+                        Name = "Tekushi Blocklist (URLs)",
+                        PolicyUrl = "https://github.com/Laurent-Tekushi/tekushi-blocklist/blob/main/CONTRIBUTING.md",
+                        SubmissionUrl = "https://github.com/Laurent-Tekushi/tekushi-blocklist/issues/new?template=missing_threat.yml"
                     },
                     new
                     {
