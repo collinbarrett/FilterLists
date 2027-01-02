@@ -19260,5 +19260,13 @@
     "issuesUrl": "https://github.com/peteti-avinash/real-download/issues",
     "licenseId": 2,
     "name": "Fake Download Sites"
+  },
+  {
+    "description": "Blocks advertising, analytics, and attribution SDK domains found in iPhone apps, while excluding domains likely to break app functionality.",
+    "homeUrl": "https://github.com/Bahoz420/ios-tracker-domains",
+    "id": 2932,
+    "issuesUrl": "https://github.com/Bahoz420/ios-tracker-domains/issues",
+    "licenseId": 24,
+    "name": "iOS App Trackers by Fluxera"
   }
 ]

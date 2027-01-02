@@ -15,7 +15,7 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
     // If you encounter a merge conflict in the line below, it means you need to
     // discard one of the migration branches and recreate its migrations on top of
     // the other branch. See https://aka.ms/efcore-docs-migrations-conflicts for more info.
-    public override string LastMigrationId => "20261229184347_UpdateTekushiPolicyAndSubmissionUrls";
+    public override string LastMigrationId => "20270102005438_AddIosAppTrackersByFluxera";
 
     protected override void BuildModel(ModelBuilder modelBuilder)
     {
@@ -21781,6 +21781,15 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                         IssuesUrl = "https://github.com/peteti-avinash/real-download/issues",
                         LicenseId = 2,
                         Name = "Fake Download Sites"
+                    },
+                    new
+                    {
+                        Id = 2932,
+                        Description = "Blocks advertising, analytics, and attribution SDK domains found in iPhone apps, while excluding domains likely to break app functionality.",
+                        HomeUrl = "https://github.com/Bahoz420/ios-tracker-domains",
+                        IssuesUrl = "https://github.com/Bahoz420/ios-tracker-domains/issues",
+                        LicenseId = 24,
+                        Name = "iOS App Trackers by Fluxera"
                     });
             });
 
@@ -35090,6 +35099,11 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                     {
                         FilterListId = 2931,
                         MaintainerId = 235
+                    },
+                    new
+                    {
+                        FilterListId = 2932,
+                        MaintainerId = 236
                     });
             });
 
@@ -47292,6 +47306,11 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                     {
                         FilterListId = 2931,
                         SyntaxId = (short)2
+                    },
+                    new
+                    {
+                        FilterListId = 2932,
+                        SyntaxId = (short)3
                     });
             });
 
@@ -65069,6 +65088,16 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                     {
                         FilterListId = 2931,
                         TagId = 51
+                    },
+                    new
+                    {
+                        FilterListId = 2932,
+                        TagId = 2
+                    },
+                    new
+                    {
+                        FilterListId = 2932,
+                        TagId = 3
                     });
             });
 
@@ -68207,6 +68236,13 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                         Id = 235,
                         Name = "Avinash Peteti",
                         Url = "https://github.com/peteti-avinash"
+                    },
+                    new
+                    {
+                        Id = 236,
+                        EmailAddress = "dev@fluxera.us",
+                        Name = "Fluxera",
+                        Url = "https://fluxera.us/"
                     });
             });
 
@@ -94800,6 +94836,14 @@ partial class QueryDbContextModelSnapshot : ModelSnapshot
                                 Primariness = (short)1,
                                 SegmentNumber = (short)1,
                                 Url = "https://peteti-avinash.github.io/real-download/fake-sites.txt"
+                            },
+                            new
+                            {
+                                FilterListId = 2932,
+                                Id = 3341,
+                                Primariness = (short)1,
+                                SegmentNumber = (short)1,
+                                Url = "https://raw.githubusercontent.com/Bahoz420/ios-tracker-domains/main/blocklist.txt"
                             });
                     });
 
